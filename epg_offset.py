@@ -36,12 +36,6 @@ SOURCES = [
         "epg": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
         "offset": 0
     },
-    {
-        "name": "捷克 CZ1",
-        "m3u": TV_M3U_URL,
-        "epg": "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
-        "offset": 0
-    },
 ]
 
 # 输出文件名
