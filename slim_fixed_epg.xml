@@ -498,6 +498,225 @@
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2026-12-06</date>
   </programme>
+<channel id="545936">
+    <display-name lang="China">CCTV-5 体育</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="545936" start="20261204000300 +0000" stop="20261204003100 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第12轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204003100 +0000" stop="20261204020000 +0000">
+    <title lang="zh">实况录像-2027年男篮世界杯亚洲区预选赛 黎巴嫩队—中国队</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204020000 +0000" stop="20261204035500 +0000">
+    <title lang="zh">2026年国际乒联混合团体世界杯-  第一阶段8</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204035500 +0000" stop="20261204040000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204040000 +0000" stop="20261204043500 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204043500 +0000" stop="20261204045800 +0000">
+    <title lang="zh">艺术里的奥林匹克(4K)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204045800 +0000" stop="20261204063000 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 欧塞尔-马赛（4K）</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204063000 +0000" stop="20261204070000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 中国上海站 25分钟版</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204070000 +0000" stop="20261204083000 +0000">
+    <title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204083000 +0000" stop="20261204093000 +0000">
+    <title lang="zh">运动一起赢</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204093000 +0000" stop="20261204100000 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204100000 +0000" stop="20261204105500 +0000">
+    <title lang="zh">篮球公园</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204105500 +0000" stop="20261204133500 +0000">
+    <title lang="zh">2026年世界泳联短池游泳锦标赛-男女混合4X50米自由泳接力决赛等</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204133500 +0000" stop="20261204143000 +0000">
+    <title lang="zh">2026/2027赛季斯诺克英国锦标赛-1/4决赛1</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204143000 +0000" stop="20261204145000 +0000">
+    <title lang="zh">体育世界</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204145000 +0000" stop="20261204160500 +0000">
+    <title lang="zh">2026/2027赛季斯诺克英国锦标赛-1/4决赛1</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204160500 +0000" stop="20261204170600 +0000">
+    <title lang="zh">2026年世界摔跤锦标赛-1（4K）</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204170600 +0000" stop="20261204183600 +0000">
+    <title lang="zh">2026/2027意大利足球甲级联赛-第10轮（米兰-国际米兰）（4K）</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204183600 +0000" stop="20261204200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第2轮 北京控股-上海久事</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204200000 +0000" stop="20261204213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 巴黎站</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204213000 +0000" stop="20261204220000 +0000">
+    <title lang="zh">实况录像-2026年射箭世界杯 中国站 2</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204220000 +0000" stop="20261204223000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204223000 +0000" stop="20261204230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="545936" start="20261205000300 +0000" stop="20261205010000 +0000">
+    <title lang="zh">2026/2027赛季国际马联场地障碍世界杯-维罗纳站（4K）</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205010000 +0000" stop="20261205023000 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 桑德兰-托特纳姆（4K）</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205023000 +0000" stop="20261205033000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 荷兰海伦芬站 多项决赛（录播）1</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205033000 +0000" stop="20261205053000 +0000">
+    <title lang="zh">2026年国际乒联混合团体世界杯-半决赛1</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205053000 +0000" stop="20261205060500 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205060500 +0000" stop="20261205070000 +0000">
+    <title lang="zh">实况录像-2026年世界职业拳王争霸赛 14</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205070000 +0000" stop="20261205093000 +0000">
+    <title lang="zh">2026/2027赛季短道速滑世界巡回赛-(中国北京站)男子500米决赛等</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205093000 +0000" stop="20261205100000 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205100000 +0000" stop="20261205120000 +0000">
+    <title lang="zh">2026年国际乒联混合团体世界杯-半决赛2</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205120000 +0000" stop="20261205135000 +0000">
+    <title lang="zh">2026/2027赛季中国男子篮球职业联赛常规赛-第9轮 北京控股 - 北京首钢</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205135000 +0000" stop="20261205145500 +0000">
+    <title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 多项决赛（录播）</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205145500 +0000" stop="20261205170600 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛第14轮-曼联—考文垂城</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205170600 +0000" stop="20261205183600 +0000">
+    <title lang="zh">2026/2027德国足球甲级联赛-第8轮（勒沃库森-斯图加特）（4K）</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205183600 +0000" stop="20261205200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第2轮 北京首钢-广东东阳光</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205200000 +0000" stop="20261205213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 尤金站</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205213000 +0000" stop="20261205220000 +0000">
+    <title lang="zh">实况录像-2026年射箭世界杯 中国站 3</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205220000 +0000" stop="20261205223000 +0000">
+    <title lang="zh">2026/2027法国足球甲级联赛-第11轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205223000 +0000" stop="20261205230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="545936" start="20261205230000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
 <channel id="545937">
     <display-name lang="China">CCTV-5+ 体育赛事</display-name>
     <icon src="" />
@@ -656,6 +875,240 @@
     <title lang="zh">2026年国际自盟场地自行车世锦赛-3（4K）</title>
     <desc />
     <date>2026-12-05</date>
+  </programme>
+<channel id="370172">
+    <display-name lang="Taiwan">民視新聞台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
+  </channel>
+  <programme channel="370172" start="20261204000000 +0000" stop="20261204003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204003000 +0000" stop="20261204010000 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204010000 +0000" stop="20261204020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204020000 +0000" stop="20261204030000 +0000">
+    <title lang="zh">民視十點台語新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204030000 +0000" stop="20261204035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204035000 +0000" stop="20261204055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204055000 +0000" stop="20261204080000 +0000">
+    <title lang="zh">頭家來開講【普】(E396)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204080000 +0000" stop="20261204083000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204083000 +0000" stop="20261204090000 +0000">
+    <title lang="zh">民視國際新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204090000 +0000" stop="20261204102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204102500 +0000" stop="20261204115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204115500 +0000" stop="20261204125500 +0000">
+    <title lang="zh">台灣最前線【普】(E2669)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204125500 +0000" stop="20261204135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2669)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204135500 +0000" stop="20261204153000 +0000">
+    <title lang="zh">台灣向前行【普】(E2160)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204153000 +0000" stop="20261204170000 +0000">
+    <title lang="zh">民視午夜新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204170000 +0000" stop="20261204173000 +0000">
+    <title lang="zh">民視英語新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204173000 +0000" stop="20261204183000 +0000">
+    <title lang="zh">台灣看世界【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204183000 +0000" stop="20261204193000 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204193000 +0000" stop="20261204203000 +0000">
+    <title lang="zh">台灣最前線【普】(E2669)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204203000 +0000" stop="20261204213000 +0000">
+    <title lang="zh">台灣最前線【普】(E2669)</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204213000 +0000" stop="20261204220000 +0000">
+    <title lang="zh">民視五點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204220000 +0000" stop="20261204230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261204230000 +0000" stop="20261205000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-04</date>
+  </programme>
+  <programme channel="370172" start="20261205000000 +0000" stop="20261205003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205003000 +0000" stop="20261205010000 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205010000 +0000" stop="20261205020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205020000 +0000" stop="20261205030000 +0000">
+    <title lang="zh">民視十點新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205030000 +0000" stop="20261205035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205035000 +0000" stop="20261205055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205055000 +0000" stop="20261205075600 +0000">
+    <title lang="zh">頭家來開講【普】(E397)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205075600 +0000" stop="20261205080000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E9)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205080000 +0000" stop="20261205090000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205090000 +0000" stop="20261205094500 +0000">
+    <title lang="zh">新聞觀測站【普】(E918)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205094500 +0000" stop="20261205095500 +0000">
+    <title lang="zh">民視晚間新聞搶先報【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205095500 +0000" stop="20261205102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205102500 +0000" stop="20261205115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205115500 +0000" stop="20261205135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2670)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205135500 +0000" stop="20261205145500 +0000">
+    <title lang="zh">十點不一樣【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205145500 +0000" stop="20261205155500 +0000">
+    <title lang="zh">民視異言堂【普】(E1444)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205155500 +0000" stop="20261205180000 +0000">
+    <title lang="zh">頭家來開講【普】(E397)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205180000 +0000" stop="20261205190000 +0000">
+    <title lang="zh">十點不一樣【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205190000 +0000" stop="20261205200000 +0000">
+    <title lang="zh">民視異言堂【普】(E1444)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205200000 +0000" stop="20261205220000 +0000">
+    <title lang="zh">台灣最前線【普】(E2670)</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205220000 +0000" stop="20261205230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261205230000 +0000" stop="20261206000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-05</date>
+  </programme>
+  <programme channel="370172" start="20261206000000 +0000" stop="20261207000000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-06</date>
   </programme>
 <channel id="410355">
     <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
@@ -1310,459 +1763,6 @@
     <title lang="zh">鳳凰早班車</title>
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2026-12-06</date>
-  </programme>
-<channel id="370172">
-    <display-name lang="Taiwan">民視新聞台</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
-  </channel>
-  <programme channel="370172" start="20261204000000 +0000" stop="20261204003000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204003000 +0000" stop="20261204010000 +0000">
-    <title lang="zh">國際早報【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204010000 +0000" stop="20261204020000 +0000">
-    <title lang="zh">民視九點新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204020000 +0000" stop="20261204030000 +0000">
-    <title lang="zh">民視十點台語新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204030000 +0000" stop="20261204035000 +0000">
-    <title lang="zh">民視十一點新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204035000 +0000" stop="20261204055000 +0000">
-    <title lang="zh">民視午間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204055000 +0000" stop="20261204080000 +0000">
-    <title lang="zh">頭家來開講【普】(E396)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204080000 +0000" stop="20261204083000 +0000">
-    <title lang="zh">民視四點新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204083000 +0000" stop="20261204090000 +0000">
-    <title lang="zh">民視國際新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204090000 +0000" stop="20261204102500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204102500 +0000" stop="20261204115500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204115500 +0000" stop="20261204125500 +0000">
-    <title lang="zh">台灣最前線【普】(E2669)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204125500 +0000" stop="20261204135500 +0000">
-    <title lang="zh">台灣最前線【普】(E2669)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204135500 +0000" stop="20261204153000 +0000">
-    <title lang="zh">台灣向前行【普】(E2160)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204153000 +0000" stop="20261204170000 +0000">
-    <title lang="zh">民視午夜新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204170000 +0000" stop="20261204173000 +0000">
-    <title lang="zh">民視英語新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204173000 +0000" stop="20261204183000 +0000">
-    <title lang="zh">台灣看世界【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204183000 +0000" stop="20261204193000 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204193000 +0000" stop="20261204203000 +0000">
-    <title lang="zh">台灣最前線【普】(E2669)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204203000 +0000" stop="20261204213000 +0000">
-    <title lang="zh">台灣最前線【普】(E2669)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204213000 +0000" stop="20261204220000 +0000">
-    <title lang="zh">民視五點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204220000 +0000" stop="20261204230000 +0000">
-    <title lang="zh">民視六點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="zh">民視七點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="370172" start="20261205000000 +0000" stop="20261205003000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205003000 +0000" stop="20261205010000 +0000">
-    <title lang="zh">國際早報【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205010000 +0000" stop="20261205020000 +0000">
-    <title lang="zh">民視九點新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205020000 +0000" stop="20261205030000 +0000">
-    <title lang="zh">民視十點新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205030000 +0000" stop="20261205035000 +0000">
-    <title lang="zh">民視十一點新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205035000 +0000" stop="20261205055000 +0000">
-    <title lang="zh">民視午間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205055000 +0000" stop="20261205075600 +0000">
-    <title lang="zh">頭家來開講【普】(E397)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205075600 +0000" stop="20261205080000 +0000">
-    <title lang="zh">飛閱文學地景XII【普】(E9)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205080000 +0000" stop="20261205090000 +0000">
-    <title lang="zh">民視四點新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205090000 +0000" stop="20261205094500 +0000">
-    <title lang="zh">新聞觀測站【普】(E918)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205094500 +0000" stop="20261205095500 +0000">
-    <title lang="zh">民視晚間新聞搶先報【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205095500 +0000" stop="20261205102500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205102500 +0000" stop="20261205115500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205115500 +0000" stop="20261205135500 +0000">
-    <title lang="zh">台灣最前線【普】(E2670)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205135500 +0000" stop="20261205145500 +0000">
-    <title lang="zh">十點不一樣【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205145500 +0000" stop="20261205155500 +0000">
-    <title lang="zh">民視異言堂【普】(E1444)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205155500 +0000" stop="20261205180000 +0000">
-    <title lang="zh">頭家來開講【普】(E397)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205180000 +0000" stop="20261205190000 +0000">
-    <title lang="zh">十點不一樣【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205190000 +0000" stop="20261205200000 +0000">
-    <title lang="zh">民視異言堂【普】(E1444)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205200000 +0000" stop="20261205220000 +0000">
-    <title lang="zh">台灣最前線【普】(E2670)</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205220000 +0000" stop="20261205230000 +0000">
-    <title lang="zh">民視六點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261205230000 +0000" stop="20261206000000 +0000">
-    <title lang="zh">民視七點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="370172" start="20261206000000 +0000" stop="20261207000000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-06</date>
-  </programme>
-<channel id="545936">
-    <display-name lang="China">CCTV-5 体育</display-name>
-    <icon src="" />
-  </channel>
-  <programme channel="545936" start="20261204000300 +0000" stop="20261204003100 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛-第12轮集锦（4K）</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204003100 +0000" stop="20261204020000 +0000">
-    <title lang="zh">实况录像-2027年男篮世界杯亚洲区预选赛 黎巴嫩队—中国队</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204020000 +0000" stop="20261204035500 +0000">
-    <title lang="zh">2026年国际乒联混合团体世界杯-  第一阶段8</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204035500 +0000" stop="20261204040000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204040000 +0000" stop="20261204043500 +0000">
-    <title lang="zh">体坛快讯</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204043500 +0000" stop="20261204045800 +0000">
-    <title lang="zh">艺术里的奥林匹克(4K)</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204045800 +0000" stop="20261204063000 +0000">
-    <title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 欧塞尔-马赛（4K）</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204063000 +0000" stop="20261204070000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 中国上海站 25分钟版</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204070000 +0000" stop="20261204083000 +0000">
-    <title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204083000 +0000" stop="20261204093000 +0000">
-    <title lang="zh">运动一起赢</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204093000 +0000" stop="20261204100000 +0000">
-    <title lang="zh">体育新闻</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204100000 +0000" stop="20261204105500 +0000">
-    <title lang="zh">篮球公园</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204105500 +0000" stop="20261204133500 +0000">
-    <title lang="zh">2026年世界泳联短池游泳锦标赛-男女混合4X50米自由泳接力决赛等</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204133500 +0000" stop="20261204143000 +0000">
-    <title lang="zh">2026/2027赛季斯诺克英国锦标赛-1/4决赛1</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204143000 +0000" stop="20261204145000 +0000">
-    <title lang="zh">体育世界</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204145000 +0000" stop="20261204160500 +0000">
-    <title lang="zh">2026/2027赛季斯诺克英国锦标赛-1/4决赛1</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204160500 +0000" stop="20261204170600 +0000">
-    <title lang="zh">2026年世界摔跤锦标赛-1（4K）</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204170600 +0000" stop="20261204183600 +0000">
-    <title lang="zh">2026/2027意大利足球甲级联赛-第10轮（米兰-国际米兰）（4K）</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204183600 +0000" stop="20261204200000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第2轮 北京控股-上海久事</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204200000 +0000" stop="20261204213000 +0000">
-    <title lang="zh">实况录像-2026年世界田联钻石联赛 巴黎站</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204213000 +0000" stop="20261204220000 +0000">
-    <title lang="zh">实况录像-2026年射箭世界杯 中国站 2</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204220000 +0000" stop="20261204223000 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204223000 +0000" stop="20261204230000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261204230000 +0000" stop="20261205000000 +0000">
-    <title lang="zh">体坛晨报</title>
-    <desc />
-    <date>2026-12-04</date>
-  </programme>
-  <programme channel="545936" start="20261205000300 +0000" stop="20261205010000 +0000">
-    <title lang="zh">2026/2027赛季国际马联场地障碍世界杯-维罗纳站（4K）</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205010000 +0000" stop="20261205023000 +0000">
-    <title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 桑德兰-托特纳姆（4K）</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205023000 +0000" stop="20261205033000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 荷兰海伦芬站 多项决赛（录播）1</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205033000 +0000" stop="20261205053000 +0000">
-    <title lang="zh">2026年国际乒联混合团体世界杯-半决赛1</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205053000 +0000" stop="20261205060500 +0000">
-    <title lang="zh">体坛快讯</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205060500 +0000" stop="20261205070000 +0000">
-    <title lang="zh">实况录像-2026年世界职业拳王争霸赛 14</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205070000 +0000" stop="20261205093000 +0000">
-    <title lang="zh">2026/2027赛季短道速滑世界巡回赛-(中国北京站)男子500米决赛等</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205093000 +0000" stop="20261205100000 +0000">
-    <title lang="zh">体育新闻</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205100000 +0000" stop="20261205120000 +0000">
-    <title lang="zh">2026年国际乒联混合团体世界杯-半决赛2</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205120000 +0000" stop="20261205135000 +0000">
-    <title lang="zh">2026/2027赛季中国男子篮球职业联赛常规赛-第9轮 北京控股 - 北京首钢</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205135000 +0000" stop="20261205145500 +0000">
-    <title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 多项决赛（录播）</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205145500 +0000" stop="20261205170600 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛第14轮-曼联—考文垂城</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205170600 +0000" stop="20261205183600 +0000">
-    <title lang="zh">2026/2027德国足球甲级联赛-第8轮（勒沃库森-斯图加特）（4K）</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205183600 +0000" stop="20261205200000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第2轮 北京首钢-广东东阳光</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205200000 +0000" stop="20261205213000 +0000">
-    <title lang="zh">实况录像-2026年世界田联钻石联赛 尤金站</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205213000 +0000" stop="20261205220000 +0000">
-    <title lang="zh">实况录像-2026年射箭世界杯 中国站 3</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205220000 +0000" stop="20261205223000 +0000">
-    <title lang="zh">2026/2027法国足球甲级联赛-第11轮集锦（4K）</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205223000 +0000" stop="20261205230000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-05</date>
-  </programme>
-  <programme channel="545936" start="20261205230000 +0000" stop="20261206000000 +0000">
-    <title lang="zh">体坛晨报</title>
-    <desc />
-    <date>2026-12-05</date>
   </programme>
 <channel id="CNN.HD.us2">
     <icon src="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&amp;h=270" />
@@ -18277,99 +18277,7 @@
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000103_019581/channelLogo?type=channel" />
     <url>http://www.ziggogo.tv</url>
   </channel>
-  <programme start="20261203003300 +0000" stop="20261203030000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203035900 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
-    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203035900 +0000" stop="20261203053000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
-    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203053000 +0000" stop="20261203073000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203073000 +0000" stop="20261203083000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Ruka: Mannen en Vrouwen Sprint</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203083000 +0000" stop="20261203091500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Ruka: Mannen 20KM Massastart Freestyle</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203091500 +0000" stop="20261203100000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Ruka: Vrouwen 20KM Massastart Freestyle</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261203110000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">SailGP</title>
-    <sub-title lang="nl">Abu Dhabi</sub-title>
-    <desc lang="nl">Hoogtepunten van de SailGP in Abu Dhabi.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Zeilen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p20221797_b_v8_af.jpg?supportsTransparency=false" />
-    <country lang="nl">GB</country>
-    <episode-num system="onscreen">E89</episode-num>
-  </programme>
-  <programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
-    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Paardensport</title>
-    <sub-title lang="nl">Weltcup: Madrid</sub-title>
-    <desc lang="nl">Verslag van diverse evenementen uit de paardensportwereld.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Paardensport</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p378945_b_v12_bq.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203130000 +0000" stop="20261203163000 +0000" channel="Eurosport.1.nl">
+  <programme start="20261204000200 +0000" stop="20261204022800 +0000" channel="Eurosport.1.nl">
     <title lang="nl">World Snooker Tour</title>
     <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
     <desc lang="nl">Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.</desc>
@@ -18378,28 +18286,7 @@
     <category lang="nl">Snooker</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203163000 +0000" stop="20261203173000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Wintersporten</title>
-    <sub-title lang="nl">IBSF World Cup - Altenberg</sub-title>
-    <desc lang="nl">Al het belangrijke nieuws in de wereld van wintersport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p996638_b_v12_ab.jpg?supportsTransparency=false" />
-    <country lang="nl">US</country>
-    <episode-num system="onscreen">E51</episode-num>
-  </programme>
-  <programme start="20261203173000 +0000" stop="20261203174500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Diverse sporten</title>
-    <sub-title lang="nl">The Power of Sport</sub-title>
-    <desc lang="nl">Beleef de power van sport!</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Sporttalkshow</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15099214_b_v8_aa.jpg?supportsTransparency=false" />
-    <country lang="nl">NL</country>
-  </programme>
-  <programme start="20261203174500 +0000" stop="20261203193000 +0000" channel="Eurosport.1.nl">
+  <programme start="20261204022800 +0000" stop="20261204032400 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
     <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
@@ -18408,54 +18295,7 @@
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203193000 +0000" stop="20261203223000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
-    <desc lang="nl">Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203223000 +0000" stop="20261203233000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Wintersporten</title>
-    <sub-title lang="nl">IBSF World Cup - Altenberg</sub-title>
-    <desc lang="nl">Al het belangrijke nieuws in de wereld van wintersport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p996638_b_v12_ab.jpg?supportsTransparency=false" />
-    <country lang="nl">US</country>
-    <episode-num system="onscreen">E51</episode-num>
-  </programme>
-  <programme start="20261203233000 +0000" stop="20261204003000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261204003000 +0000" stop="20261204030000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
-    <desc lang="nl">Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261204030000 +0000" stop="20261204040000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261204040000 +0000" stop="20261204044500 +0000" channel="Eurosport.1.nl">
+  <programme start="20261204032400 +0000" stop="20261204041000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
     <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
@@ -18464,7 +18304,7 @@
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261204044500 +0000" stop="20261204053000 +0000" channel="Eurosport.1.nl">
+  <programme start="20261204041000 +0000" stop="20261204053000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
     <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
@@ -18887,7 +18727,7 @@
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261206114500 +0000" stop="20261206123000 +0000" channel="Eurosport.1.nl">
+  <programme start="20261206114500 +0000" stop="20261206123500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Langlaufen</title>
     <sub-title lang="nl">Trondheim: Vrouwen Skiatlon</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
@@ -18896,23 +18736,13 @@
     <category lang="nl">Crosscountry skiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261206123000 +0000" stop="20261206123500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Wielrennen: Cycling Show</title>
-    <sub-title lang="nl">Cycling Show</sub-title>
-    <desc lang="nl">Een sportreportage die zich richt op de wereld van het wielrennen.</desc>
-    <date>2026</date>
-    <category lang="nl">Wielrennen</category>
-    <category lang="nl">Entertainment</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p19081668_b_v8_ae.jpg?supportsTransparency=false" />
-    <country lang="nl">DE</country>
-  </programme>
   <programme start="20261206123500 +0000" stop="20261206134500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">Superprestige Veldrijden</title>
-    <sub-title lang="nl">Mannen Ruddervoorde</sub-title>
-    <desc lang="nl">Liveverslag van de openingswedstrijd van het Superprestige-seizoen in Ruddervoorde.</desc>
-    <date>2025</date>
+    <sub-title lang="nl">Ruddervoorde - Mannen</sub-title>
+    <desc lang="nl">Verslag van de races gereden in het Superprestige veldrijden.</desc>
+    <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Mountainbiken</category>
+    <category lang="nl">Wielrennen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p27079673_b_v11_ae.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261206134500 +0000" stop="20261206140500 +0000" channel="Eurosport.1.nl">
@@ -18928,9 +18758,9 @@
     <title lang="nl">Superprestige Veldrijden</title>
     <sub-title lang="nl">Ruddervoorde - Mannen</sub-title>
     <desc lang="nl">Verslag van de races gereden in het Superprestige veldrijden.</desc>
-    <date>2025</date>
+    <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Mountainbiken</category>
+    <category lang="nl">Wielrennen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p27079673_b_v11_ae.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261206151500 +0000" stop="20261206160000 +0000" channel="Eurosport.1.nl">
@@ -19014,159 +18844,124 @@
     <category lang="nl">Skispringen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203010500 +0000" stop="20261203020000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Killington: Reuzenslalom: Run 2: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203030100 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203030100 +0000" stop="20261203053000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207003000 +0000" stop="20261207023000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
     <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Snooker</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203053000 +0000" stop="20261203063000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Killington: Reuzenslalom: Run 2: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+  <programme start="20261207023000 +0000" stop="20261207040000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">Atletiek</title>
+    <sub-title lang="nl">Marathon van Valencia</sub-title>
+    <desc lang="nl">Verslag van wedstrijden uit de atletiekwereld.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+    <category lang="nl">Atletiek</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p516702_b_v8_bn.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203063000 +0000" stop="20261203073000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203073000 +0000" stop="20261203100000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
     <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Snooker</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203100000 +0000" stop="20261203110000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
-    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203130000 +0000" stop="20261203140000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
-    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207060000 +0000" stop="20261207064500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Killington: Reuzenslalom: Run 2: Vrouwen</sub-title>
+    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207064500 +0000" stop="20261207073000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Killington: Slalom: Run 2: Vrouwen</sub-title>
+    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203160000 +0000" stop="20261203164500 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207073000 +0000" stop="20261207090000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">Atletiek</title>
+    <sub-title lang="nl">Marathon van Valencia</sub-title>
+    <desc lang="nl">Verslag van wedstrijden uit de atletiekwereld.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Atletiek</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p516702_b_v8_bn.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Ruka: Mannen 20KM Massastart Freestyle</sub-title>
+    <sub-title lang="nl">Trondheim: Vrouwen 10 km Klassiek</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Crosscountry skiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203164500 +0000" stop="20261203173000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Mannen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Ruka: HS142: Mannen</sub-title>
+    <sub-title lang="nl">Wisla: HS134: Vrouwen :</sub-title>
     <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Skispringen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203173000 +0000" stop="20261203183000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">Paardensport</title>
-    <sub-title lang="nl">Weltcup: Madrid</sub-title>
-    <desc lang="nl">Verslag van diverse evenementen uit de paardensportwereld.</desc>
+  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Paardensport</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p378945_b_v12_bq.jpg?supportsTransparency=false" />
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203183000 +0000" stop="20261203203000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIA WEC</title>
-    <sub-title lang="nl">6 uur van São Paulo</sub-title>
+  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Motorsport</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p11631169_b_v12_ae.jpg?supportsTransparency=false" />
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203203000 +0000" stop="20261203213000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Mannen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203213000 +0000" stop="20261203230000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
     <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
@@ -19175,16 +18970,43 @@
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203230000 +0000" stop="20261204010000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIA WEC</title>
-    <sub-title lang="nl">6 uur van Fuji - Race</sub-title>
-    <desc lang="nl">Verslag van de races uit de World Endurance Championship klasse.</desc>
+  <programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Motorsport</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p11631169_b_v12_ae.jpg?supportsTransparency=false" />
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Vrouwen :</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208003000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim - Mannen en Vrouwen Sprint Vrije Stijl</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261204005600 +0000" stop="20261204015600 +0000" channel="Eurosport.2.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
     <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
@@ -19193,7 +19015,7 @@
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261204020000 +0000" stop="20261204030000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261204015600 +0000" stop="20261204025500 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
     <sub-title lang="nl">Kontiolahti : Sprint, Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
@@ -19202,7 +19024,7 @@
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261204030000 +0000" stop="20261204053000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261204025500 +0000" stop="20261204053000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">World Snooker Tour</title>
     <sub-title lang="nl">UK Championship: Ronde 2</sub-title>
     <desc lang="nl">Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.</desc>
@@ -19238,7 +19060,6 @@
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p996638_b_v12_ab.jpg?supportsTransparency=false" />
     <country lang="nl">US</country>
-    <episode-num system="onscreen">E51</episode-num>
   </programme>
   <programme start="20261204083000 +0000" stop="20261204100000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">World Snooker Tour</title>
@@ -19716,5 +19537,176 @@
     <category lang="nl">Sport</category>
     <category lang="nl">Crosscountry skiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Vrouwen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207023000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207040000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Vrouwen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Mannen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207073000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207081500 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207081500 +0000" stop="20261207090000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Vrouwen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Mannen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Vrouwen :</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Wisla: HS134: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Trondheim: Mannen 10 km Klassiek</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Beaver Creek: Afdaling: Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">UK Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208003000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">International Championship: Finale</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
   </tv>
