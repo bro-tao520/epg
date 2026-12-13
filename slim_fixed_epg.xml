@@ -1,5 +1,1765 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<tv generator-info-name="EPG-Merger-Bot" generator-info-url="https://github.com/"><channel id="ESPN2.HD.us2">
+<tv generator-info-name="EPG-Merger-Bot" generator-info-url="https://github.com/"><channel id="545937">
+    <display-name lang="China">CCTV-5+ 体育赛事</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="545937" start="20261213003000 +0000" stop="20261213015900 +0000">
+    <title lang="zh">2026/2027德国足球甲级联赛-第12轮（莱比锡—美因茨）（4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213015900 +0000" stop="20261213030000 +0000">
+    <title lang="zh">2026/2027赛季单板滑雪大跳台世界杯-北京站 （4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213030000 +0000" stop="20261213042900 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第12轮 浙江浙商证券—北京控股</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213042900 +0000" stop="20261213060000 +0000">
+    <title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213060000 +0000" stop="20261213070500 +0000">
+    <title lang="zh">2026年世界羽联世界巡回赛总决赛-决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213070500 +0000" stop="20261213073500 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第14轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213073500 +0000" stop="20261213083000 +0000">
+    <title lang="zh">实况录像-2026年世界职业拳王争霸赛 14</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213083000 +0000" stop="20261213095900 +0000">
+    <title lang="zh">实况录像-2026/2027赛季欧洲篮球联赛 第16轮 帕纳辛纳科斯—奥林匹亚科斯</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213095900 +0000" stop="20261213113000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213113000 +0000" stop="20261213135500 +0000">
+    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第13轮（山西汾酒—青岛崂山啤酒）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213135500 +0000" stop="20261213160000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第15轮（阿森纳—伯恩茅斯）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213160000 +0000" stop="20261213182000 +0000">
+    <title lang="zh">2026/2027法国足球甲级联赛-第14轮（雷恩—摩纳哥）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213182000 +0000" stop="20261213183600 +0000">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克国际锦标赛 塔猜亚的147</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213183600 +0000" stop="20261213200000 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 桑德兰-托特纳姆（4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213200000 +0000" stop="20261213213000 +0000">
+    <title lang="zh">2026年澳大利亚网球公开赛-  女单半决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213213000 +0000" stop="20261213220000 +0000">
+    <title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 罗马尼亚布加勒斯特站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213220000 +0000" stop="20261213233000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 布鲁塞尔站 1</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261213233000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 日本带广站 1</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545937" start="20261214003000 +0000" stop="20261214020000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第12轮 浙江浙商证券—北京控股</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214020000 +0000" stop="20261214030100 +0000">
+    <title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214030100 +0000" stop="20261214043100 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第15轮 利物浦—利兹联（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214043100 +0000" stop="20261214060200 +0000">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214060200 +0000" stop="20261214073200 +0000">
+    <title lang="zh">实况录像-2026/2027赛季欧洲篮球联赛 第16轮 帕纳辛纳科斯—奥林匹亚科斯</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214073200 +0000" stop="20261214083300 +0000">
+    <title lang="zh">逐冰追雪（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214083300 +0000" stop="20261214100400 +0000">
+    <title lang="zh">实况录像-2026年ATP年终总决赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214100400 +0000" stop="20261214113400 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第13轮 山西汾酒—青岛崂山啤酒</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214113400 +0000" stop="20261214123500 +0000">
+    <title lang="zh">实况录像-WTT总决赛2026 比赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214123500 +0000" stop="20261214133600 +0000">
+    <title lang="zh">2026年世界羽联世界巡回赛总决赛-1（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214133600 +0000" stop="20261214150500 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季法甲联赛第14轮 巴黎圣日耳曼—巴黎（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214150500 +0000" stop="20261214160500 +0000">
+    <title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 韩国首尔站 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214160500 +0000" stop="20261214170600 +0000">
+    <title lang="zh">实况录像-2026年世界举重锦标赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214170600 +0000" stop="20261214183600 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第7轮 山东高速—广东东阳光</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214183600 +0000" stop="20261214200000 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第11轮 切尔西—利兹联（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214200000 +0000" stop="20261214213000 +0000">
+    <title lang="zh">2026年澳大利亚网球公开赛- 女单决赛</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214213000 +0000" stop="20261214220000 +0000">
+    <title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 中国澳门站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214220000 +0000" stop="20261214233000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 布鲁塞尔站 2</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545937" start="20261214233000 +0000" stop="20261215000000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 日本带广站 2</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+<channel id="410378">
+    <display-name lang="Hong Kong">鳳凰衛視中文台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129153829170771_55" />
+  </channel>
+  <programme channel="410378" start="20261213000000 +0000" stop="20261213005500 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213005500 +0000" stop="20261213010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213010000 +0000" stop="20261213014500 +0000">
+    <title lang="zh">大新聞大歷史 第566集</title>
+    <desc>《大新聞大歷史》是新聞式紀錄片, 旨在透過正在發生的新聞, 沿著歷史的脈絡, 全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓, 還原新聞背後的邏輯。新聞紀錄片去除盤根錯節, 梳理由關鍵點構成的事實框架, 穿越在歷史和現實之間, 進行一場思想驗證。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213014500 +0000" stop="20261213020000 +0000">
+    <title lang="zh">我的香港故事 第253集</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213020000 +0000" stop="20261213025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213025700 +0000" stop="20261213030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213030000 +0000" stop="20261213040000 +0000">
+    <title lang="zh">皇牌大放送</title>
+    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213040000 +0000" stop="20261213045700 +0000">
+    <title lang="zh">鳳凰午間專列 </title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213045700 +0000" stop="20261213050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213050000 +0000" stop="20261213053000 +0000">
+    <title lang="zh">冷暖人生 第455集</title>
+    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213053000 +0000" stop="20261213060000 +0000">
+    <title lang="zh">文化大觀園 第503集</title>
+    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213060000 +0000" stop="20261213070000 +0000">
+    <title lang="zh">我們和牠們 第177集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213070000 +0000" stop="20261213075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213075700 +0000" stop="20261213080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213080000 +0000" stop="20261213083000 +0000">
+    <title lang="zh">石評天下 第184集</title>
+    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213083000 +0000" stop="20261213090000 +0000">
+    <title lang="zh">紀錄大時代 第1711集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213090000 +0000" stop="20261213100000 +0000">
+    <title lang="zh">皇牌大放送</title>
+    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213100000 +0000" stop="20261213102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800 </title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213102700 +0000" stop="20261213103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213103000 +0000" stop="20261213110000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213110000 +0000" stop="20261213113000 +0000">
+    <title lang="zh">築夢天下 第510集</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213113000 +0000" stop="20261213123000 +0000">
+    <title lang="zh">鳳凰大健康 第416集</title>
+    <desc>《鳳凰大健康》是全媒體健康科普節目, 精準鎖定25-65歲商業領袖、中產白領與高知人群為核心受眾。節目以熱點健康話題為切入點, 深度融合傳統中醫智慧與前沿西醫成果, 匯聚院士領銜的頂級專家團隊, 依托 XR 虛擬場景與 AI 智能圖形技術, 打造虛實交織的沉浸式視聽體驗。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213123000 +0000" stop="20261213130000 +0000">
+    <title lang="zh">發現大灣區 第201集</title>
+    <desc>《發現大灣區》: 現今越來越多目光聚焦粵港澳大灣區, 尋找發展機遇與空間。《發現大灣區》以鳳凰記者親身走訪大灣區9+2城市的形式, 運用雜誌式專題片手法, 深度報道灣區內的地標、人物及熱點, 引領觀眾全方位地體驗、感受大灣區的繁榮與創新, 機遇與煙火氣, 一同發現灣區內那些鮮為人知的成功故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213130000 +0000" stop="20261213135500 +0000">
+    <title lang="zh">時事直通車 </title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213135500 +0000" stop="20261213140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213140000 +0000" stop="20261213143000 +0000">
+    <title lang="zh">近觀中國 第255集</title>
+    <desc>《近觀中國》: 是一檔觀察類紀實節目, 以中英雙語字幕呈現。外國人擔當主角, 遊歷中國各地, 體驗多元生活, 探討熱點事件, 對話不同人群, 挖掘個人故事, 展現中國在政治、經濟、科技、文化等領域發生的變化。節目引入西方視角, 創新有趣、自然真實, 為全球華人觀眾講述中國故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213143000 +0000" stop="20261213144500 +0000">
+    <title lang="zh">我的香港故事 第254集</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213144500 +0000" stop="20261213153000 +0000">
+    <title lang="zh">笑逐言開 第659集</title>
+    <desc>《笑逐言開》是節目運用嶄新的多媒體手段和獨特的串連解讀方式, 通過主持人現場脫口秀來演繹各類資訊, 帶給您更有營養的週末。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213153000 +0000" stop="20261213160000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213160000 +0000" stop="20261213162700 +0000">
+    <title lang="zh">鳳凰洲際快車 </title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213162700 +0000" stop="20261213163000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213163000 +0000" stop="20261213170000 +0000">
+    <title lang="zh">文化大觀園 第503集</title>
+    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213170000 +0000" stop="20261213180000 +0000">
+    <title lang="zh">鳳凰大健康 第416集</title>
+    <desc>《鳳凰大健康》是全媒體健康科普節目, 精準鎖定25-65歲商業領袖、中產白領與高知人群為核心受眾。節目以熱點健康話題為切入點, 深度融合傳統中醫智慧與前沿西醫成果, 匯聚院士領銜的頂級專家團隊, 依托 XR 虛擬場景與 AI 智能圖形技術, 打造虛實交織的沉浸式視聽體驗。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213180000 +0000" stop="20261213183000 +0000">
+    <title lang="zh">紀錄大時代 第1711集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213183000 +0000" stop="20261213190000 +0000">
+    <title lang="zh">香港新視點 第534集</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213190000 +0000" stop="20261213193000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213193000 +0000" stop="20261213200000 +0000">
+    <title lang="zh">築夢天下 第510集</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213200000 +0000" stop="20261213203000 +0000">
+    <title lang="zh">風雲對話 第448集</title>
+    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213203000 +0000" stop="20261213210000 +0000">
+    <title lang="zh">近觀中國 第255集</title>
+    <desc>《近觀中國》: 是一檔觀察類紀實節目, 以中英雙語字幕呈現。外國人擔當主角, 遊歷中國各地, 體驗多元生活, 探討熱點事件, 對話不同人群, 挖掘個人故事, 展現中國在政治、經濟、科技、文化等領域發生的變化。節目引入西方視角, 創新有趣、自然真實, 為全球華人觀眾講述中國故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213210000 +0000" stop="20261213211500 +0000">
+    <title lang="zh">我的香港故事 第254集</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213211500 +0000" stop="20261213220000 +0000">
+    <title lang="zh">笑逐言開 第659集</title>
+    <desc>《笑逐言開》是節目運用嶄新的多媒體手段和獨特的串連解讀方式, 通過主持人現場脫口秀來演繹各類資訊, 帶給您更有營養的週末。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213220000 +0000" stop="20261213223000 +0000">
+    <title lang="zh">紀錄大時代 第1711集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213223000 +0000" stop="20261213230000 +0000">
+    <title lang="zh">我們和牠們 第177集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213230000 +0000" stop="20261213235700 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261213235700 +0000" stop="20261214000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410378" start="20261214000000 +0000" stop="20261214005700 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214005700 +0000" stop="20261214010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214010000 +0000" stop="20261214020000 +0000">
+    <title lang="zh">皇牌大放送</title>
+    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214020000 +0000" stop="20261214025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214025700 +0000" stop="20261214030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214030000 +0000" stop="20261214033000 +0000">
+    <title lang="zh">築夢天下 第510集</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214033000 +0000" stop="20261214040000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214040000 +0000" stop="20261214045500 +0000">
+    <title lang="zh">鳳凰午間專列 </title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214045500 +0000" stop="20261214050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214050000 +0000" stop="20261214053000 +0000">
+    <title lang="zh">我們和牠們 第199集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214053000 +0000" stop="20261214063000 +0000">
+    <title lang="zh">鳳凰大健康 第416集</title>
+    <desc>《鳳凰大健康》是全媒體健康科普節目, 精準鎖定25-65歲商業領袖、中產白領與高知人群為核心受眾。節目以熱點健康話題為切入點, 深度融合傳統中醫智慧與前沿西醫成果, 匯聚院士領銜的頂級專家團隊, 依托 XR 虛擬場景與 AI 智能圖形技術, 打造虛實交織的沉浸式視聽體驗。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214063000 +0000" stop="20261214070000 +0000">
+    <title lang="zh">發現大灣區 第201集</title>
+    <desc>《發現大灣區》: 現今越來越多目光聚焦粵港澳大灣區, 尋找發展機遇與空間。《發現大灣區》以鳳凰記者親身走訪大灣區9+2城市的形式, 運用雜誌式專題片手法, 深度報道灣區內的地標、人物及熱點, 引領觀眾全方位地體驗、感受大灣區的繁榮與創新, 機遇與煙火氣, 一同發現灣區內那些鮮為人知的成功故事。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214070000 +0000" stop="20261214075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214075700 +0000" stop="20261214080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214080000 +0000" stop="20261214083000 +0000">
+    <title lang="zh">近觀中國 第255集</title>
+    <desc>《近觀中國》: 是一檔觀察類紀實節目, 以中英雙語字幕呈現。外國人擔當主角, 遊歷中國各地, 體驗多元生活, 探討熱點事件, 對話不同人群, 挖掘個人故事, 展現中國在政治、經濟、科技、文化等領域發生的變化。節目引入西方視角, 創新有趣、自然真實, 為全球華人觀眾講述中國故事。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214083000 +0000" stop="20261214090000 +0000">
+    <title lang="zh">紀錄大時代 第1712集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214090000 +0000" stop="20261214093000 +0000">
+    <title lang="zh">空間觀策 第253集</title>
+    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214093000 +0000" stop="20261214100000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214100000 +0000" stop="20261214102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800 </title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214102700 +0000" stop="20261214103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214103000 +0000" stop="20261214110000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214110000 +0000" stop="20261214113000 +0000">
+    <title lang="zh">亞洲財經透視 第1289集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214113000 +0000" stop="20261214120000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214120000 +0000" stop="20261214123000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214123000 +0000" stop="20261214130000 +0000">
+    <title lang="zh">鳳凰衝擊播 第1030集 </title>
+    <desc>《問答神州》: 致力採訪兩岸四地的關鍵人物, 與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展, 將眼光投向快速增長的中國經濟、改革轉型中的大時代。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214130000 +0000" stop="20261214135500 +0000">
+    <title lang="zh">時事直通車 </title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214135500 +0000" stop="20261214140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214140000 +0000" stop="20261214143000 +0000">
+    <title lang="zh">鳳凰聚焦 第1291集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214143000 +0000" stop="20261214150000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214150000 +0000" stop="20261214153000 +0000">
+    <title lang="zh">亞洲財經透視 第1289集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214153000 +0000" stop="20261214160000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214160000 +0000" stop="20261214165700 +0000">
+    <title lang="zh">鳳凰洲際快車 </title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214165700 +0000" stop="20261214170000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214170000 +0000" stop="20261214173000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214173000 +0000" stop="20261214180000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214180000 +0000" stop="20261214183000 +0000">
+    <title lang="zh">紀錄大時代 第1712集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214183000 +0000" stop="20261214190000 +0000">
+    <title lang="zh">亞洲財經透視 第1289集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214190000 +0000" stop="20261214193000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214193000 +0000" stop="20261214200000 +0000">
+    <title lang="zh">鳳凰聚焦 第1291集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214200000 +0000" stop="20261214203000 +0000">
+    <title lang="zh">空間觀策 第253集</title>
+    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214203000 +0000" stop="20261214210000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214210000 +0000" stop="20261214213000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214213000 +0000" stop="20261214220000 +0000">
+    <title lang="zh">鳳凰衝擊播 第1030集 </title>
+    <desc>《問答神州》: 致力採訪兩岸四地的關鍵人物, 與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展, 將眼光投向快速增長的中國經濟、改革轉型中的大時代。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214220000 +0000" stop="20261214223000 +0000">
+    <title lang="zh">紀錄大時代 第1712集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214223000 +0000" stop="20261214230000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214230000 +0000" stop="20261214235700 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261214235700 +0000" stop="20261215000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410378" start="20261215000000 +0000" stop="20261216000000 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-15</date>
+  </programme>
+<channel id="410355">
+    <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" />
+  </channel>
+  <programme channel="410355" start="20261213000000 +0000" stop="20261213005500 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213005500 +0000" stop="20261213010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213010000 +0000" stop="20261213012700 +0000">
+    <title lang="zh">鳳凰正點播報 0900</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213012700 +0000" stop="20261213013000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213013000 +0000" stop="20261213020000 +0000">
+    <title lang="zh">風雲對話</title>
+    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213020000 +0000" stop="20261213025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213025700 +0000" stop="20261213030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213030000 +0000" stop="20261213034500 +0000">
+    <title lang="zh">鳳凰正點播報 1100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213034500 +0000" stop="20261213040000 +0000">
+    <title lang="zh">我的香港故事</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213040000 +0000" stop="20261213045700 +0000">
+    <title lang="zh">鳳凰午間專列</title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213045700 +0000" stop="20261213050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213050000 +0000" stop="20261213052700 +0000">
+    <title lang="zh">鳳凰正點播報 1300</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213052700 +0000" stop="20261213053000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213053000 +0000" stop="20261213060000 +0000">
+    <title lang="zh">築夢天下</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213060000 +0000" stop="20261213062700 +0000">
+    <title lang="zh">鳳凰正點播報 1400</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213062700 +0000" stop="20261213063000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213063000 +0000" stop="20261213070000 +0000">
+    <title lang="zh">風雲對話</title>
+    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213070000 +0000" stop="20261213075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213075700 +0000" stop="20261213080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213080000 +0000" stop="20261213082700 +0000">
+    <title lang="zh">鳳凰正點播報 1600</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213082700 +0000" stop="20261213083000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213083000 +0000" stop="20261213090000 +0000">
+    <title lang="zh">問答神州</title>
+    <desc>《問答神州》: 致力採訪兩岸四地的關鍵人物, 與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展, 將眼光投向快速增長的中國經濟、改革轉型中的大時代。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213090000 +0000" stop="20261213091500 +0000">
+    <title lang="zh">鳳凰正點播報 1700</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213091500 +0000" stop="20261213100000 +0000">
+    <title lang="zh">中國深度財經</title>
+    <desc>《中國深度財經》: 節目以上海為據點, 全面、深入探討中國內地經濟發展狀況, 從而讓世界更準確地了解中國、了解上海。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213100000 +0000" stop="20261213102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213102700 +0000" stop="20261213103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213103000 +0000" stop="20261213110000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213110000 +0000" stop="20261213111300 +0000">
+    <title lang="zh">華聞大直播</title>
+    <desc>《華聞大直播》: 報導兩岸三地和大中華地區的重大事件, 以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間, 關注時事和社會民生。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213111300 +0000" stop="20261213111500 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213111500 +0000" stop="20261213120000 +0000">
+    <title lang="zh">大新聞大歷史</title>
+    <desc>《大新聞大歷史》是新聞式紀錄片, 旨在透過正在發生的新聞, 沿著歷史的脈絡, 全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓, 還原新聞背後的邏輯。新聞紀錄片去除盤根錯節, 梳理由關鍵點構成的事實框架, 穿越在歷史和現實之間, 進行一場思想驗證。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213120000 +0000" stop="20261213122700 +0000">
+    <title lang="zh">鳳凰焦點新聞 2000</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213122700 +0000" stop="20261213123000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213123000 +0000" stop="20261213130000 +0000">
+    <title lang="zh">香港新視點</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213130000 +0000" stop="20261213135500 +0000">
+    <title lang="zh">時事直通車</title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213135500 +0000" stop="20261213140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213140000 +0000" stop="20261213142700 +0000">
+    <title lang="zh">鳳凰正點播報 2200</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213142700 +0000" stop="20261213143000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213143000 +0000" stop="20261213150000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213150000 +0000" stop="20261213151500 +0000">
+    <title lang="zh">鳳凰正點播報 2300</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213151500 +0000" stop="20261213153000 +0000">
+    <title lang="zh">我的香港故事</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213153000 +0000" stop="20261213160000 +0000">
+    <title lang="zh">問答神州</title>
+    <desc>《問答神州》: 致力採訪兩岸四地的關鍵人物, 與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展, 將眼光投向快速增長的中國經濟、改革轉型中的大時代。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213160000 +0000" stop="20261213162700 +0000">
+    <title lang="zh">鳳凰洲際快車</title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213162700 +0000" stop="20261213163000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213163000 +0000" stop="20261213170000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213170000 +0000" stop="20261213172700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213172700 +0000" stop="20261213173000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213173000 +0000" stop="20261213181500 +0000">
+    <title lang="zh">大新聞大歷史</title>
+    <desc>《大新聞大歷史》是新聞式紀錄片, 旨在透過正在發生的新聞, 沿著歷史的脈絡, 全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓, 還原新聞背後的邏輯。新聞紀錄片去除盤根錯節, 梳理由關鍵點構成的事實框架, 穿越在歷史和現實之間, 進行一場思想驗證。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213181500 +0000" stop="20261213190000 +0000">
+    <title lang="zh">中國深度財經</title>
+    <desc>《中國深度財經》: 節目以上海為據點, 全面、深入探討中國內地經濟發展狀況, 從而讓世界更準確地了解中國、了解上海。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213190000 +0000" stop="20261213192700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213192700 +0000" stop="20261213193000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213193000 +0000" stop="20261213195700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213195700 +0000" stop="20261213200000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213200000 +0000" stop="20261213202700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213202700 +0000" stop="20261213203000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213203000 +0000" stop="20261213205700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213205700 +0000" stop="20261213210000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213210000 +0000" stop="20261213212700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213212700 +0000" stop="20261213213000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213213000 +0000" stop="20261213220000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213220000 +0000" stop="20261213222700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213222700 +0000" stop="20261213223000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213223000 +0000" stop="20261213230000 +0000">
+    <title lang="zh">香港新視點</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213230000 +0000" stop="20261213235700 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261213235700 +0000" stop="20261214000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="410355" start="20261214000000 +0000" stop="20261214005700 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214005700 +0000" stop="20261214010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214010000 +0000" stop="20261214011500 +0000">
+    <title lang="zh">鳳凰正點播報 0900</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214011500 +0000" stop="20261214020000 +0000">
+    <title lang="zh">大新聞大歷史</title>
+    <desc>《大新聞大歷史》是新聞式紀錄片, 旨在透過正在發生的新聞, 沿著歷史的脈絡, 全方位探索事件的點、線、面、四維空間和三體世界。由表象勾勒事件輪廓, 還原新聞背後的邏輯。新聞紀錄片去除盤根錯節, 梳理由關鍵點構成的事實框架, 穿越在歷史和現實之間, 進行一場思想驗證。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214020000 +0000" stop="20261214025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214025700 +0000" stop="20261214030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214030000 +0000" stop="20261214032700 +0000">
+    <title lang="zh">鳳凰正點播報 1100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214032700 +0000" stop="20261214033000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214033000 +0000" stop="20261214040000 +0000">
+    <title lang="zh">問答神州</title>
+    <desc>《問答神州》: 致力採訪兩岸四地的關鍵人物, 與政壇精英進行高端對話。觀眾將可第一時間掌握中國的最新變化和發展, 將眼光投向快速增長的中國經濟、改革轉型中的大時代。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214040000 +0000" stop="20261214045500 +0000">
+    <title lang="zh">鳳凰午間專列</title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214045500 +0000" stop="20261214050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214050000 +0000" stop="20261214052700 +0000">
+    <title lang="zh">鳳凰正點播報 1300</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214052700 +0000" stop="20261214053000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214053000 +0000" stop="20261214060000 +0000">
+    <title lang="zh">香港新視點</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214060000 +0000" stop="20261214062700 +0000">
+    <title lang="zh">鳳凰正點播報 1400</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214062700 +0000" stop="20261214063000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214063000 +0000" stop="20261214065700 +0000">
+    <title lang="zh">鳳凰正點播報 1400</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214065700 +0000" stop="20261214070000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214070000 +0000" stop="20261214075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214075700 +0000" stop="20261214080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214080000 +0000" stop="20261214085700 +0000">
+    <title lang="zh">鳳凰正點播報 1600</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214085700 +0000" stop="20261214090000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214090000 +0000" stop="20261214092700 +0000">
+    <title lang="zh">鳳凰正點播報 1700</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214092700 +0000" stop="20261214093000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214093000 +0000" stop="20261214100000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214100000 +0000" stop="20261214102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214102700 +0000" stop="20261214103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214103000 +0000" stop="20261214110000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214110000 +0000" stop="20261214115700 +0000">
+    <title lang="zh">華聞大直播</title>
+    <desc>《華聞大直播》: 報導兩岸三地和大中華地區的重大事件, 以及與您生活息息相關的最新資訊；第一時間直擊報導新聞時間, 關注時事和社會民生。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214115700 +0000" stop="20261214120000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214120000 +0000" stop="20261214122700 +0000">
+    <title lang="zh">鳳凰焦點新聞 2000</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214122700 +0000" stop="20261214123000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214123000 +0000" stop="20261214130000 +0000">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214130000 +0000" stop="20261214135500 +0000">
+    <title lang="zh">時事直通車</title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214135500 +0000" stop="20261214140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214140000 +0000" stop="20261214143000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214143000 +0000" stop="20261214150000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214150000 +0000" stop="20261214152700 +0000">
+    <title lang="zh">鳳凰焦點新聞 2300</title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214152700 +0000" stop="20261214153000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214153000 +0000" stop="20261214160000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214160000 +0000" stop="20261214165700 +0000">
+    <title lang="zh">鳳凰洲際快車</title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214165700 +0000" stop="20261214170000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214170000 +0000" stop="20261214172700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214172700 +0000" stop="20261214173000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214173000 +0000" stop="20261214180000 +0000">
+    <title lang="zh">金石財經</title>
+    <desc>《金石財經》精確對準匯股走勢, 鎖定最新金融行情, 結算每日熱門財經話題, 即日即時評論各項消息。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214180000 +0000" stop="20261214182700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214182700 +0000" stop="20261214183000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214183000 +0000" stop="20261214190000 +0000">
+    <title lang="zh">鳳凰財經日報</title>
+    <desc>《鳳凰財經日報》每日精選當天最矚目的經濟數據, 世界各地的政經新聞, 並廣邀各方專家進行連線點評, 提供獨到精闢的見解。亦會向觀眾提供全方位的新聞視覺, 率先把握時局帶來的機遇。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214190000 +0000" stop="20261214192700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214192700 +0000" stop="20261214193000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214193000 +0000" stop="20261214200000 +0000">
+    <title lang="zh">總編輯時間</title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214200000 +0000" stop="20261214202700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214202700 +0000" stop="20261214203000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214203000 +0000" stop="20261214205700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214205700 +0000" stop="20261214210000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214210000 +0000" stop="20261214212700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214212700 +0000" stop="20261214213000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214213000 +0000" stop="20261214220000 +0000">
+    <title lang="zh">新聞今日談</title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214220000 +0000" stop="20261214222700 +0000">
+    <title lang="zh">鳳凰正點播報 0100</title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214222700 +0000" stop="20261214223000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214223000 +0000" stop="20261214230000 +0000">
+    <title lang="zh">鳳凰聚焦</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214230000 +0000" stop="20261214235700 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261214235700 +0000" stop="20261215000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="410355" start="20261215000000 +0000" stop="20261216000000 +0000">
+    <title lang="zh">鳳凰早班車</title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-15</date>
+  </programme>
+<channel id="370172">
+    <display-name lang="Taiwan">民視新聞台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
+  </channel>
+  <programme channel="370172" start="20261213000000 +0000" stop="20261213003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213003000 +0000" stop="20261213005600 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213005600 +0000" stop="20261213010000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E10)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213010000 +0000" stop="20261213020000 +0000">
+    <title lang="zh">財經週日趴【普】(E378)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213020000 +0000" stop="20261213030000 +0000">
+    <title lang="zh">民視十點新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213030000 +0000" stop="20261213034500 +0000">
+    <title lang="zh">決策者【普】(E239)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213034500 +0000" stop="20261213060000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213060000 +0000" stop="20261213070000 +0000">
+    <title lang="zh">科學再發現【普】(E14)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213070000 +0000" stop="20261213075600 +0000">
+    <title lang="zh">民視三點新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213075600 +0000" stop="20261213080000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E10)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213080000 +0000" stop="20261213090000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213090000 +0000" stop="20261213095500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213095500 +0000" stop="20261213102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213102500 +0000" stop="20261213115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213115500 +0000" stop="20261213130000 +0000">
+    <title lang="zh">台灣演義【普】(E807)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213130000 +0000" stop="20261213150000 +0000">
+    <title lang="zh">挑戰新聞【普】(E1739)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213150000 +0000" stop="20261213163000 +0000">
+    <title lang="zh">民視全球新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213163000 +0000" stop="20261213173000 +0000">
+    <title lang="zh">台灣演義【普】(E807)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213173000 +0000" stop="20261213193000 +0000">
+    <title lang="zh">挑戰新聞【普】(E1739)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213193000 +0000" stop="20261213203000 +0000">
+    <title lang="zh">民視異言堂【普】(E1445)</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213203000 +0000" stop="20261213220000 +0000">
+    <title lang="zh">民視全球新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213220000 +0000" stop="20261213230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261213230000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="370172" start="20261214000000 +0000" stop="20261214003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214003000 +0000" stop="20261214010000 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214010000 +0000" stop="20261214020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214020000 +0000" stop="20261214025600 +0000">
+    <title lang="zh">民視十點台語新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214025600 +0000" stop="20261214030000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E10)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214030000 +0000" stop="20261214035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214035000 +0000" stop="20261214055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214055000 +0000" stop="20261214080000 +0000">
+    <title lang="zh">頭家來開講【普】(E404)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214080000 +0000" stop="20261214083000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214083000 +0000" stop="20261214090000 +0000">
+    <title lang="zh">民視國際新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214090000 +0000" stop="20261214102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214102500 +0000" stop="20261214115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214115500 +0000" stop="20261214125500 +0000">
+    <title lang="zh">台灣最前線【普】(E2677)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214125500 +0000" stop="20261214135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2677)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214135500 +0000" stop="20261214153000 +0000">
+    <title lang="zh">台灣向前行【普】(E2166)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214153000 +0000" stop="20261214170000 +0000">
+    <title lang="zh">民視午夜新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214170000 +0000" stop="20261214180000 +0000">
+    <title lang="zh">台灣看世界【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214180000 +0000" stop="20261214193000 +0000">
+    <title lang="zh">台灣向前行【普】(E2166)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214193000 +0000" stop="20261214203000 +0000">
+    <title lang="zh">台灣最前線【普】(E2677)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214203000 +0000" stop="20261214213000 +0000">
+    <title lang="zh">台灣最前線【普】(E2677)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214213000 +0000" stop="20261214220000 +0000">
+    <title lang="zh">民視五點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214220000 +0000" stop="20261214230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261214230000 +0000" stop="20261215000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="370172" start="20261215000000 +0000" stop="20261216000000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-15</date>
+  </programme>
+<channel id="545936">
+    <display-name lang="China">CCTV-5 体育</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="545936" start="20261213000300 +0000" stop="20261213003000 +0000">
+    <title lang="zh">2026/2027德国足球甲级联赛-第12轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213003000 +0000" stop="20261213030000 +0000">
+    <title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛（魔术-76人）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213030000 +0000" stop="20261213040000 +0000">
+    <title lang="zh">WTT总决赛2026-单打半决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213040000 +0000" stop="20261213043000 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213043000 +0000" stop="20261213070000 +0000">
+    <title lang="zh">WTT总决赛2026-单打半决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213070000 +0000" stop="20261213110000 +0000">
+    <title lang="zh">2026年世界羽联世界巡回赛总决赛- 决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213110000 +0000" stop="20261213113000 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213113000 +0000" stop="20261213120000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站 多项决赛（录播）2</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213120000 +0000" stop="20261213140000 +0000">
+    <title lang="zh">WTT总决赛2026-女单决赛、男单决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213140000 +0000" stop="20261213160000 +0000">
+    <title lang="zh">2026/2027意大利足球甲级联赛-第15轮（国际米兰—都灵）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213160000 +0000" stop="20261213180500 +0000">
+    <title lang="zh">2026国际足联U17世界杯-决赛</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213180500 +0000" stop="20261213183600 +0000">
+    <title lang="zh">实况录像-2026/2027赛季短道速滑世界巡回赛 中国上海站 25分钟版</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213183600 +0000" stop="20261213200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第10轮 山西汾酒—北京首钢</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213200000 +0000" stop="20261213213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 厦门站</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213213000 +0000" stop="20261213220000 +0000">
+    <title lang="zh">实况录像-2026年射箭世界杯 中国站 3</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213220000 +0000" stop="20261213223000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第6轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213223000 +0000" stop="20261213230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261213230000 +0000" stop="20261214000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-13</date>
+  </programme>
+  <programme channel="545936" start="20261214000300 +0000" stop="20261214010100 +0000">
+    <title lang="zh">2026/2027赛季短道速滑世界巡回赛-中国北京站1（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214010100 +0000" stop="20261214023100 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第15轮 利物浦—利兹联（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214023100 +0000" stop="20261214035500 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第13轮 山西汾酒—青岛崂山啤酒</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214035500 +0000" stop="20261214040000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214040000 +0000" stop="20261214043500 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214043500 +0000" stop="20261214045800 +0000">
+    <title lang="zh">艺术里的奥林匹克(4K)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214045800 +0000" stop="20261214060000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站（录播）3</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214060000 +0000" stop="20261214073000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 男子单人滑</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214073000 +0000" stop="20261214085500 +0000">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214085500 +0000" stop="20261214090000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214090000 +0000" stop="20261214100000 +0000">
+    <title lang="zh">运动一起赢</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214100000 +0000" stop="20261214103000 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214103000 +0000" stop="20261214113000 +0000">
+    <title lang="zh">天下足球</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214113000 +0000" stop="20261214133000 +0000">
+    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第13轮 (北京首钢 - 福建晋江文旅)</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214133000 +0000" stop="20261214143500 +0000">
+    <title lang="zh">体育世界</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214143500 +0000" stop="20261214153500 +0000">
+    <title lang="zh">实况录像-WTT总决赛2026 比赛 1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214153500 +0000" stop="20261214163500 +0000">
+    <title lang="zh">2026/2027赛季自由式滑雪大跳台世界杯-北京站（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214163500 +0000" stop="20261214170600 +0000">
+    <title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 瑞士洛桑站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214170600 +0000" stop="20261214183600 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第12轮 曼联-布伦特福德（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214183600 +0000" stop="20261214200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第11轮 山东高速—浙江浙商证券</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214200000 +0000" stop="20261214213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 拉巴特站</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214213000 +0000" stop="20261214220000 +0000">
+    <title lang="zh">实况录像-精品赛事记录-2026年射箭世界杯墨西哥站 中国队金牌1</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214220000 +0000" stop="20261214223000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第7轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214223000 +0000" stop="20261214230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+  <programme channel="545936" start="20261214230000 +0000" stop="20261215000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-14</date>
+  </programme>
+<channel id="ESPN2.HD.us2">
     <icon src="http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&amp;h=270" />
     <url>http://www.tmsapi.com</url>
@@ -16484,201 +18244,6 @@
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000103_019581/channelLogo?type=channel" />
     <url>http://www.ziggogo.tv</url>
   </channel>
-  <programme start="20261212003000 +0000" stop="20261212023000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 2</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212023000 +0000" stop="20261212040000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Freestyleskiën</title>
-    <sub-title lang="nl">Val Thorens: Skicross</sub-title>
-    <desc lang="nl">Verslag van de FIS-wereldbeker skicross in Val Thorens, Frankrijk.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Freestyle skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p10434734_b_v12_ah.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 2</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212060000 +0000" stop="20261212064500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Davos - Mannen en Vrouwen Teamsprint Vrije Stijl</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2025</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212064500 +0000" stop="20261212070500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIL Wereldbeker Rodelen</title>
-    <desc lang="nl">Verslaggeving van de jaarlijkse wedstrijd die wordt georganiseerd door de Internationale Rodelbond.</desc>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Luge</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p28703568_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212070500 +0000" stop="20261212071000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">Diverse sporten</title>
-    <sub-title lang="nl">The Power of Sport</sub-title>
-    <desc lang="nl">Beleef de power van sport!</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Sporttalkshow</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15099214_b_v8_aa.jpg?supportsTransparency=false" />
-    <country lang="nl">NL</country>
-  </programme>
-  <programme start="20261212071000 +0000" stop="20261212074500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIL Wereldbeker Rodelen</title>
-    <desc lang="nl">Verslaggeving van de jaarlijkse wedstrijd die wordt georganiseerd door de Internationale Rodelbond.</desc>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Luge</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p28703568_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212074500 +0000" stop="20261212084500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek : Afdaling Vrouwen</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit het alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p9623917_b_v8_az.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212084500 +0000" stop="20261212103000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Val d'Isere: Reuzenslalom: Run 1: Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Biatlon: Le Grand-Bornand : Sprint, Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Val d'Isere: Reuzenslalom: Run 2: Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212133000 +0000" stop="20261212143000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212143000 +0000" stop="20261212170000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 3</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212170000 +0000" stop="20261212174500 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Davos : Sprint Vrije Stijl, Mannen en Vrouwen Kwalificaties</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212174500 +0000" stop="20261212193000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212193000 +0000" stop="20261212210000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 4</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212220000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Kwartfinale</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Halve Finale</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Finale</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213003000 +0000" channel="Eurosport.1.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
   <programme start="20261213003000 +0000" stop="20261213023000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">World Snooker Tour</title>
     <sub-title lang="nl">Shoot Out: Finale</sub-title>
@@ -17051,7 +18616,7 @@
   </programme>
   <programme start="20261214230000 +0000" stop="20261214234500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
@@ -17069,7 +18634,7 @@
   </programme>
   <programme start="20261215003000 +0000" stop="20261215011500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Massastart: Vrouwen</sub-title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
@@ -17096,9 +18661,9 @@
   </programme>
   <programme start="20261215040000 +0000" stop="20261215050000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Vrouwen</sub-title>
+    <sub-title lang="nl">Wereldbeker in Beaver Creek: Afdaling, Mannen</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
-    <date>2026</date>
+    <date>2022</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
@@ -17150,7 +18715,7 @@
   </programme>
   <programme start="20261215103000 +0000" stop="20261215111500 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Massastart: Vrouwen</sub-title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
@@ -17220,106 +18785,25 @@
     <category lang="nl">Skispringen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212023000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+  <programme start="20261216003000 +0000" stop="20261216020000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212023000 +0000" stop="20261212040000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 2</sub-title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
     <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Snooker</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Sprint: Mannen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Langlaufen</title>
-    <sub-title lang="nl">Davos - Mannen en Vrouwen Teamsprint Vrije Stijl</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
-    <date>2025</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Crosscountry skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212060000 +0000" stop="20261212072000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">World Snooker Tour</title>
-    <sub-title lang="nl">Shoot Out: Ronde 2</sub-title>
-    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snooker</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212072000 +0000" stop="20261212080500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Noordse Combinatie</title>
-    <sub-title lang="nl">Val di Fiemme: HS106 Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbeker wedstrijden in de discipline noordse combinatie.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Nordic combined skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740135_b_v11_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212080500 +0000" stop="20261212090500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Noordse Combinatie</title>
-    <sub-title lang="nl">Val di Fiemme: HS106 Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbeker wedstrijden in de discipline noordse combinatie.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Nordic combined skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740135_b_v11_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212090500 +0000" stop="20261212100000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Titisee-Neustadt : HS142, Mannen Kwalificaties</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212100000 +0000" stop="20261212110500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Snowboarding</title>
-    <sub-title lang="nl">Cervinia: Snowboardcross</sub-title>
-    <desc lang="nl">Verslag van de FIS-wereldbeker snowboardcross in Cervinia, Italië.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snowboarden</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022521_b_v8_al.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212110500 +0000" stop="20261212114500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Noordse Combinatie</title>
-    <sub-title lang="nl">Val di Fiemme: HS106 Mannen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbeker wedstrijden in de discipline noordse combinatie.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Nordic combined skiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740135_b_v11_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212114500 +0000" stop="20261212133000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Titisee-Neustadt: HS142: Vrouwen</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212133000 +0000" stop="20261212143000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
     <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
@@ -17328,16 +18812,34 @@
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212143000 +0000" stop="20261212162500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Schansspringen</title>
-    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Skispringen</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212162500 +0000" stop="20261212180000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Massastart: Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216073000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Wereldbeker Langlaufen</title>
     <sub-title lang="nl">Davos : Sprint Vrije Stijl, Mannen en Vrouwen Kwalificaties</sub-title>
     <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
@@ -17346,7 +18848,25 @@
     <category lang="nl">Crosscountry skiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212180000 +0000" stop="20261212190000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216073000 +0000" stop="20261216090000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216100000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Vrouwen</sub-title>
+    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Schansspringen</title>
     <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
     <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
@@ -17355,43 +18875,44 @@
     <category lang="nl">Skispringen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212190000 +0000" stop="20261212194500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Snowboarding</title>
-    <sub-title lang="nl">Cervinia: Snowboardcross</sub-title>
-    <desc lang="nl">Verslag van de FIS-wereldbeker snowboardcross in Cervinia, Italië.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Snowboarden</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022521_b_v8_al.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212194500 +0000" stop="20261212201500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212201500 +0000" stop="20261212204500 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Biathlon</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
-  </programme>
-  <programme start="20261212204500 +0000" stop="20261212220000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216110000 +0000" stop="20261216120000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">FIS Schansspringen</title>
     <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
-    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
     <category lang="nl">Skispringen</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="Eurosport.2.nl">
+  <programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">Wielrennen</title>
+    <sub-title lang="nl">Kopenhagen: Review</sub-title>
+    <desc lang="nl">Een titanenstrijd in het voorjaar, een zenuwslopende Giro en een recordverpulverende Tadej Pogačar - 2025 bracht wielerliefhebbers opnieuw ongelofelijk veel om van te genieten!</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Wielrennen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p361949_b_v8_bm.jpg?supportsTransparency=false" />
+    <country lang="nl">IT</country>
+  </programme>
+  <programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216170000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 2</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="Eurosport.1.nl">
     <title lang="nl">T100 Triathlon World Tour</title>
     <sub-title lang="nl">Doha</sub-title>
     <desc lang="nl">Verslag van de races in de T100 Triatlon Word Tour.</desc>
@@ -17400,14 +18921,52 @@
     <category lang="nl">Triathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p26623976_b_v11_aa.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="Eurosport.2.nl">
-    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
-    <sub-title lang="nl">Beaver Creek: Afdaling: Vrouwen</sub-title>
-    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+  <programme start="20261216173000 +0000" stop="20261216180000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">T100 Triathlon World Tour</title>
+    <sub-title lang="nl">Doha</sub-title>
+    <desc lang="nl">Verslag van de races in de T100 Triatlon Word Tour.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
-    <category lang="nl">Alpineskiën</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+    <category lang="nl">Triathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p26623976_b_v11_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">Zeilen</title>
+    <sub-title lang="nl">Spirit of Yachting</sub-title>
+    <desc lang="nl">Samenvattingen en hoogtepunten uit de wereld van het zeilen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Zeilen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p7964323_b_v11_bd.jpg?supportsTransparency=false" />
+    <country lang="nl">US</country>
+    <episode-num system="onscreen">E131</episode-num>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216190000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 2</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216230000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 2</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217003000 +0000" channel="Eurosport.1.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Davos : Sprint Vrije Stijl, Mannen en Vrouwen Kwalificaties</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261213010000 +0000" stop="20261213023000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">FIS Schansspringen</title>
@@ -17848,7 +19407,7 @@
   </programme>
   <programme start="20261215020000 +0000" stop="20261215023000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
@@ -17866,6 +19425,11 @@
   </programme>
   <programme start="20261215030000 +0000" stop="20261215033000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261215033000 +0000" stop="20261215040000 +0000" channel="Eurosport.2.nl">
@@ -17888,6 +19452,11 @@
   </programme>
   <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261215073000 +0000" stop="20261215080000 +0000" channel="Eurosport.2.nl">
@@ -17919,6 +19488,11 @@
   </programme>
   <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Eurosport.2.nl">
     <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Wereldbeker in Beaver Creek: Afdaling, Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2022</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Eurosport.2.nl">
@@ -17950,7 +19524,7 @@
   </programme>
   <programme start="20261215160000 +0000" stop="20261215164500 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
-    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Mannen</sub-title>
     <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
     <date>2026</date>
     <category lang="nl">Sport</category>
@@ -17968,6 +19542,11 @@
   </programme>
   <programme start="20261215173000 +0000" stop="20261215181500 +0000" channel="Eurosport.2.nl">
     <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261215181500 +0000" stop="20261215190000 +0000" channel="Eurosport.2.nl">
@@ -18032,5 +19611,240 @@
     <category lang="nl">Sport</category>
     <category lang="nl">Biathlon</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216020000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216070000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216073000 +0000" stop="20261216080000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216083000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Massastart: Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216120000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">World Snooker Tour</title>
+    <sub-title lang="nl">Scottish Open: Ronde 1</sub-title>
+    <desc lang="nl">Verslag van de toernooien gespeeld in de World Snooker Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Snooker</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p24829502_b_v12_ab.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216133000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Davos : Sprint Vrije Stijl, Mannen en Vrouwen Kwalificaties</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Langlaufen</title>
+    <sub-title lang="nl">Davos: Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden uit de langlaufsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Crosscountry skiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740059_b_v8_ac.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216143000 +0000" stop="20261216150000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216160000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Vrouwen</sub-title>
+    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Live verslagen van de wereldbekerwedstrijden uit de schansspringsport.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Sprint, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Pursuit: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand: Massastart: Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216203000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">IBU Wereldbeker Biatlon</title>
+    <sub-title lang="nl">Le Grand-Bornand : Massastart, Mannen</sub-title>
+    <desc lang="nl">Verslag van de IBU wereldbeker Biatlon wedstrijden.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Biathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p25740016_b_v7_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216213000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Schansspringen</title>
+    <sub-title lang="nl">Titisee-Neustadt: HS142: Mannen</sub-title>
+    <desc lang="nl">Mis geen sprong: van Lillehammer tot Planica zie je de beste springers ter aarde in actie tijdens het wereldbekerseizoen schansspringen.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Skispringen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p488856_b_v8_ba.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">Wielrennen</title>
+    <sub-title lang="nl">Kopenhagen: Review</sub-title>
+    <desc lang="nl">Een titanenstrijd in het voorjaar, een zenuwslopende Giro en een recordverpulverende Tadej Pogačar - 2025 bracht wielerliefhebbers opnieuw ongelofelijk veel om van te genieten!</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Wielrennen</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p361949_b_v8_bm.jpg?supportsTransparency=false" />
+    <country lang="nl">IT</country>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216223000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">T100 Triathlon World Tour</title>
+    <sub-title lang="nl">Doha</sub-title>
+    <desc lang="nl">Verslag van de races in de T100 Triatlon Word Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Triathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p26623976_b_v11_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">T100 Triathlon World Tour</title>
+    <sub-title lang="nl">Doha</sub-title>
+    <desc lang="nl">Verslag van de races in de T100 Triatlon Word Tour.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Triathlon</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p26623976_b_v11_aa.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261216234500 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Val d'Isere: Slalom: Run 2: Mannen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
+  </programme>
+  <programme start="20261216234500 +0000" stop="20261217003000 +0000" channel="Eurosport.2.nl">
+    <title lang="nl">FIS Wereldbeker Alpineskiën</title>
+    <sub-title lang="nl">Beaver Creek: Super-G: Vrouwen</sub-title>
+    <desc lang="nl">Verslag van de FIS wereldbekerwedstrijden alpineskiën.</desc>
+    <date>2026</date>
+    <category lang="nl">Sport</category>
+    <category lang="nl">Alpineskiën</category>
+    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p23022515_b_v8_ak.jpg?supportsTransparency=false" />
   </programme>
   </tv>
