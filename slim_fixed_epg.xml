@@ -208,973 +208,6 @@
     <desc />
     <date>2026-12-26</date>
   </programme>
-<channel id="370172">
-    <display-name lang="Taiwan">民視新聞台</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
-  </channel>
-  <programme channel="370172" start="20261225000000 +0000" stop="20261225003000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225003000 +0000" stop="20261225010000 +0000">
-    <title lang="zh">國際早報【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225010000 +0000" stop="20261225020000 +0000">
-    <title lang="zh">民視九點新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225020000 +0000" stop="20261225030000 +0000">
-    <title lang="zh">民視十點台語新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225030000 +0000" stop="20261225035000 +0000">
-    <title lang="zh">民視十一點新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225035000 +0000" stop="20261225055000 +0000">
-    <title lang="zh">民視午間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225055000 +0000" stop="20261225080000 +0000">
-    <title lang="zh">頭家來開講【普】(E414)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225080000 +0000" stop="20261225083000 +0000">
-    <title lang="zh">民視四點新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225083000 +0000" stop="20261225090000 +0000">
-    <title lang="zh">民視國際新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225090000 +0000" stop="20261225102500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225102500 +0000" stop="20261225115500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225115500 +0000" stop="20261225125500 +0000">
-    <title lang="zh">台灣最前線【普】(E2687)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225125500 +0000" stop="20261225135500 +0000">
-    <title lang="zh">台灣最前線【普】(E2687)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225135500 +0000" stop="20261225153000 +0000">
-    <title lang="zh">台灣向前行【普】(E2175)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225153000 +0000" stop="20261225170000 +0000">
-    <title lang="zh">民視午夜新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225170000 +0000" stop="20261225180000 +0000">
-    <title lang="zh">台灣看世界【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225180000 +0000" stop="20261225193000 +0000">
-    <title lang="zh">台灣向前行【普】(E2175)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225193000 +0000" stop="20261225203000 +0000">
-    <title lang="zh">台灣最前線【普】(E2687)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225203000 +0000" stop="20261225213000 +0000">
-    <title lang="zh">台灣最前線【普】(E2687)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="zh">民視五點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225220000 +0000" stop="20261225230000 +0000">
-    <title lang="zh">民視六點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="zh">民視七點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="370172" start="20261226000000 +0000" stop="20261226003000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226003000 +0000" stop="20261226005600 +0000">
-    <title lang="zh">國際早報【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226005600 +0000" stop="20261226010000 +0000">
-    <title lang="zh">飛閱文學地景XII【普】(E11)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226010000 +0000" stop="20261226020000 +0000">
-    <title lang="zh">民視九點新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226020000 +0000" stop="20261226030000 +0000">
-    <title lang="zh">民視十點新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226030000 +0000" stop="20261226035000 +0000">
-    <title lang="zh">民視十一點新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226035000 +0000" stop="20261226055000 +0000">
-    <title lang="zh">民視午間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226055000 +0000" stop="20261226075600 +0000">
-    <title lang="zh">頭家來開講【普】(E415)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226075600 +0000" stop="20261226080000 +0000">
-    <title lang="zh">飛閱文學地景XII【普】(E12)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226080000 +0000" stop="20261226090000 +0000">
-    <title lang="zh">民視四點新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226090000 +0000" stop="20261226094500 +0000">
-    <title lang="zh">新聞觀測站【普】(E921)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226094500 +0000" stop="20261226095500 +0000">
-    <title lang="zh">民視晚間新聞搶先報【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226095500 +0000" stop="20261226102500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226102500 +0000" stop="20261226115500 +0000">
-    <title lang="zh">民視晚間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226115500 +0000" stop="20261226135500 +0000">
-    <title lang="zh">台灣最前線【普】(E2688)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226135500 +0000" stop="20261226145500 +0000">
-    <title lang="zh">十點不一樣【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226145500 +0000" stop="20261226155500 +0000">
-    <title lang="zh">民視異言堂【普】(E1447)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226155500 +0000" stop="20261226180000 +0000">
-    <title lang="zh">頭家來開講【普】(E415)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226180000 +0000" stop="20261226190000 +0000">
-    <title lang="zh">十點不一樣【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">民視異言堂【普】(E1447)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226200000 +0000" stop="20261226220000 +0000">
-    <title lang="zh">台灣最前線【普】(E2688)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226220000 +0000" stop="20261226230000 +0000">
-    <title lang="zh">民視六點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261226230000 +0000" stop="20261227000000 +0000">
-    <title lang="zh">民視七點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="370172" start="20261227000000 +0000" stop="20261228000000 +0000">
-    <title lang="zh">民視八點晨間新聞【普】</title>
-    <desc />
-    <date>2026-12-27</date>
-  </programme>
-<channel id="545936">
-    <display-name lang="China">CCTV-5 体育</display-name>
-    <icon src="" />
-  </channel>
-  <programme channel="545936" start="20261225000300 +0000" stop="20261225010100 +0000">
-    <title lang="zh">2026/2027赛季北欧两项世界杯-奥地利拉姆绍站 男子个人标准台、10公里越野滑雪</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225010100 +0000" stop="20261225023100 +0000">
-    <title lang="zh">国际足球赛场-26-27赛季德甲联赛第14轮 莱比锡—多特蒙德（4K）</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225023100 +0000" stop="20261225035500 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第17轮 广州智都集团—浙江浙商证券</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225035500 +0000" stop="20261225040000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225040000 +0000" stop="20261225043500 +0000">
-    <title lang="zh">体坛快讯</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225043500 +0000" stop="20261225045800 +0000">
-    <title lang="zh">艺术里的奥林匹克(4K)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225045800 +0000" stop="20261225063000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 决赛</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225063000 +0000" stop="20261225070000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 表演滑</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225070000 +0000" stop="20261225073000 +0000">
-    <title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 1</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225073000 +0000" stop="20261225085500 +0000">
-    <title lang="zh">实况录像-2026年国际乒联混合团体世界杯 半决赛</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225085500 +0000" stop="20261225090000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225090000 +0000" stop="20261225100000 +0000">
-    <title lang="zh">运动一起赢</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225100000 +0000" stop="20261225103500 +0000">
-    <title lang="zh">体育新闻</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225103500 +0000" stop="20261225113000 +0000">
-    <title lang="zh">篮球公园</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225113000 +0000" stop="20261225133000 +0000">
-    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第18轮 (上海久事 - 山东高速)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225133000 +0000" stop="20261225143500 +0000">
-    <title lang="zh">体育世界</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225143500 +0000" stop="20261225153500 +0000">
-    <title lang="zh">实况录像-华彩2026—CMG体育记忆 5</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225153500 +0000" stop="20261225160500 +0000">
-    <title lang="zh">2026/2027德国足球甲级联赛-第14轮集锦(4K)</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225160500 +0000" stop="20261225170600 +0000">
-    <title lang="zh">实况录像-2026年世界举重锦标赛 1</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225170600 +0000" stop="20261225183600 +0000">
-    <title lang="zh">国际足球赛场-26-27赛季英超联赛第13轮 曼城—利兹联（4K）</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225183600 +0000" stop="20261225200000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 北京首钢—辽宁本钢</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225200000 +0000" stop="20261225213000 +0000">
-    <title lang="zh">实况录像-2026年世界田联钻石联赛 苏黎世站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="zh">实况录像-精品赛事记录-2026年射箭世界杯墨西哥站 中国队金牌2</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225223000 +0000" stop="20261225230000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="zh">体坛晨报</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="545936" start="20261226000300 +0000" stop="20261226003000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季跳台滑雪世界杯 奥地利欣岑巴赫站 女子个人标准台 第一场</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226003000 +0000" stop="20261226015500 +0000">
-    <title lang="zh">国际足球赛场-26-27赛季英超联赛第16轮 桑德兰—水晶宫（4K）</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226015500 +0000" stop="20261226032000 +0000">
-    <title lang="zh">实况录像-2026年ATP年终总决赛 半决赛</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226032000 +0000" stop="20261226043000 +0000">
-    <title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(掘金-勇士)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226043000 +0000" stop="20261226044500 +0000">
-    <title lang="zh">体坛快讯</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226044500 +0000" stop="20261226060500 +0000">
-    <title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(掘金-勇士)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226060500 +0000" stop="20261226062800 +0000">
-    <title lang="zh">艺术里的奥林匹克(4K)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226062800 +0000" stop="20261226073100 +0000">
-    <title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 1</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226073100 +0000" stop="20261226085500 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第18轮 上海久事—山东高速</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226085500 +0000" stop="20261226090000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226090000 +0000" stop="20261226100000 +0000">
-    <title lang="zh">健康舞起来-首届CMG广场舞大赛-11(4K)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226100000 +0000" stop="20261226103000 +0000">
-    <title lang="zh">体育新闻</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226103000 +0000" stop="20261226113000 +0000">
-    <title lang="zh">实况录像-华彩2026—CMG体育记忆 6</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226113000 +0000" stop="20261226135500 +0000">
-    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第18轮 (北京首钢 - 广东东阳光)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226135500 +0000" stop="20261226145500 +0000">
-    <title lang="zh">实况录像-WTT总决赛2026 比赛 3</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226145500 +0000" stop="20261226170600 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛-第17轮 (伊普斯威奇—布伦特福德)</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226170600 +0000" stop="20261226183600 +0000">
-    <title lang="zh">2026国际足联U17世界杯-决赛（4K）</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226183600 +0000" stop="20261226200000 +0000">
-    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 浙江稠州金租—山西汾酒</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226200000 +0000" stop="20261226213000 +0000">
-    <title lang="zh">实况录像-2026年世界田联钻石联赛 布鲁塞尔站 1</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226213000 +0000" stop="20261226220000 +0000">
-    <title lang="zh">实况录像-2026年射箭世界杯 中国站 1</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226220000 +0000" stop="20261226223000 +0000">
-    <title lang="zh">2026/2027英格兰足球超级联赛-第12轮集锦（4K）</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226223000 +0000" stop="20261226230000 +0000">
-    <title lang="zh">健身动起来</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="545936" start="20261226230000 +0000" stop="20261227000000 +0000">
-    <title lang="zh">体坛晨报</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-<channel id="410378">
-    <display-name lang="Hong Kong">鳳凰衛視中文台</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129153829170771_55" />
-  </channel>
-  <programme channel="410378" start="20261225000000 +0000" stop="20261225005700 +0000">
-    <title lang="zh">鳳凰早班車 </title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225005700 +0000" stop="20261225010000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225010000 +0000" stop="20261225013000 +0000">
-    <title lang="zh">鳳凰全球連線 </title>
-    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225013000 +0000" stop="20261225020000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225020000 +0000" stop="20261225025700 +0000">
-    <title lang="zh">鳳凰正點播報 1000 </title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225025700 +0000" stop="20261225030000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225030000 +0000" stop="20261225033000 +0000">
-    <title lang="zh">鳳凰聚焦 第1299集</title>
-    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225033000 +0000" stop="20261225040000 +0000">
-    <title lang="zh">有報天天讀 </title>
-    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225040000 +0000" stop="20261225045500 +0000">
-    <title lang="zh">鳳凰午間專列 </title>
-    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225045500 +0000" stop="20261225050000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225050000 +0000" stop="20261225060000 +0000">
-    <title lang="zh">總編輯時間 </title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225060000 +0000" stop="20261225063000 +0000">
-    <title lang="zh">我們和牠們 第200集</title>
-    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225063000 +0000" stop="20261225070000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225070000 +0000" stop="20261225075700 +0000">
-    <title lang="zh">鳳凰正點播報 1500 </title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225075700 +0000" stop="20261225080000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225080000 +0000" stop="20261225083000 +0000">
-    <title lang="zh">鳳凰衝擊播 第450集 </title>
-    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225083000 +0000" stop="20261225090000 +0000">
-    <title lang="zh">紀錄大時代 第1723集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225090000 +0000" stop="20261225093000 +0000">
-    <title lang="zh">冷暖人生 第456集</title>
-    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225093000 +0000" stop="20261225100000 +0000">
-    <title lang="zh">有報天天讀 </title>
-    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225100000 +0000" stop="20261225102700 +0000">
-    <title lang="zh">鳳凰焦點新聞 1800 </title>
-    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225102700 +0000" stop="20261225103000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225103000 +0000" stop="20261225110000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225110000 +0000" stop="20261225113000 +0000">
-    <title lang="zh">亞洲財經透視 第1298集</title>
-    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225113000 +0000" stop="20261225120000 +0000">
-    <title lang="zh">總編輯時間 </title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225120000 +0000" stop="20261225123000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225123000 +0000" stop="20261225130000 +0000">
-    <title lang="zh">鳳凰衝擊播 第255集 </title>
-    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225130000 +0000" stop="20261225135500 +0000">
-    <title lang="zh">時事直通車 </title>
-    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225135500 +0000" stop="20261225140000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225140000 +0000" stop="20261225143000 +0000">
-    <title lang="zh">鳳凰聚焦 第1300集</title>
-    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225143000 +0000" stop="20261225150000 +0000">
-    <title lang="zh">鳳凰全球連線 </title>
-    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225150000 +0000" stop="20261225153000 +0000">
-    <title lang="zh">亞洲財經透視 第1298集</title>
-    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225153000 +0000" stop="20261225160000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225160000 +0000" stop="20261225165700 +0000">
-    <title lang="zh">鳳凰洲際快車 </title>
-    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225165700 +0000" stop="20261225170000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225170000 +0000" stop="20261225173000 +0000">
-    <title lang="zh">有報天天讀 </title>
-    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225173000 +0000" stop="20261225180000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225180000 +0000" stop="20261225183000 +0000">
-    <title lang="zh">紀錄大時代 第1723集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225183000 +0000" stop="20261225190000 +0000">
-    <title lang="zh">亞洲財經透視 第1298集</title>
-    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225190000 +0000" stop="20261225193000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225193000 +0000" stop="20261225200000 +0000">
-    <title lang="zh">鳳凰聚焦 第1300集</title>
-    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225200000 +0000" stop="20261225203000 +0000">
-    <title lang="zh">冷暖人生 第456集</title>
-    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225203000 +0000" stop="20261225210000 +0000">
-    <title lang="zh">鳳凰全球連線 </title>
-    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225210000 +0000" stop="20261225213000 +0000">
-    <title lang="zh">有報天天讀 </title>
-    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225213000 +0000" stop="20261225220000 +0000">
-    <title lang="zh">鳳凰衝擊播 第255集 </title>
-    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225220000 +0000" stop="20261225223000 +0000">
-    <title lang="zh">紀錄大時代 第1723集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225223000 +0000" stop="20261225230000 +0000">
-    <title lang="zh">總編輯時間 </title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225230000 +0000" stop="20261225235500 +0000">
-    <title lang="zh">鳳凰早班車 </title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261225235500 +0000" stop="20261226000000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-25</date>
-  </programme>
-  <programme channel="410378" start="20261226000000 +0000" stop="20261226005500 +0000">
-    <title lang="zh">鳳凰早班車 </title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226005500 +0000" stop="20261226010000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226010000 +0000" stop="20261226013000 +0000">
-    <title lang="zh">鳳凰全球連線 </title>
-    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226013000 +0000" stop="20261226020000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226020000 +0000" stop="20261226025700 +0000">
-    <title lang="zh">鳳凰正點播報 1000 </title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226025700 +0000" stop="20261226030000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226030000 +0000" stop="20261226033000 +0000">
-    <title lang="zh">鳳凰聚焦 第1300集</title>
-    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226033000 +0000" stop="20261226040000 +0000">
-    <title lang="zh">文化大觀園 第505集</title>
-    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226040000 +0000" stop="20261226045500 +0000">
-    <title lang="zh">鳳凰午間專列 </title>
-    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226045500 +0000" stop="20261226050000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226050000 +0000" stop="20261226053000 +0000">
-    <title lang="zh">總編輯時間 </title>
-    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226053000 +0000" stop="20261226060000 +0000">
-    <title lang="zh">香港新視點 第535集</title>
-    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226060000 +0000" stop="20261226061500 +0000">
-    <title lang="zh">我的香港故事 第255集</title>
-    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226061500 +0000" stop="20261226063000 +0000">
-    <title lang="zh">我的香港故事 第254集</title>
-    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226063000 +0000" stop="20261226070000 +0000">
-    <title lang="zh">鳳凰大視野</title>
-    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226070000 +0000" stop="20261226075700 +0000">
-    <title lang="zh">鳳凰正點播報 1500 </title>
-    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226075700 +0000" stop="20261226080000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226080000 +0000" stop="20261226083000 +0000">
-    <title lang="zh">鳳凰衝擊播 第255集 </title>
-    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226083000 +0000" stop="20261226090000 +0000">
-    <title lang="zh">紀錄大時代 第1724集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226090000 +0000" stop="20261226093000 +0000">
-    <title lang="zh">近觀中國 第256集</title>
-    <desc>《近觀中國》: 是一檔觀察類紀實節目, 以中英雙語字幕呈現。外國人擔當主角, 遊歷中國各地, 體驗多元生活, 探討熱點事件, 對話不同人群, 挖掘個人故事, 展現中國在政治、經濟、科技、文化等領域發生的變化。節目引入西方視角, 創新有趣、自然真實, 為全球華人觀眾講述中國故事。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226093000 +0000" stop="20261226100000 +0000">
-    <title lang="zh">築夢天下 第511集</title>
-    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226100000 +0000" stop="20261226102700 +0000">
-    <title lang="zh">鳳凰焦點新聞 1800 </title>
-    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226102700 +0000" stop="20261226103000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226103000 +0000" stop="20261226110000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226110000 +0000" stop="20261226113000 +0000">
-    <title lang="zh">我們和牠們 第201集</title>
-    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226113000 +0000" stop="20261226120000 +0000">
-    <title lang="zh">石評天下 第186集</title>
-    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226120000 +0000" stop="20261226130000 +0000">
-    <title lang="zh">冷暖人生 第457集</title>
-    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226130000 +0000" stop="20261226135500 +0000">
-    <title lang="zh">時事直通車 </title>
-    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226135500 +0000" stop="20261226140000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226140000 +0000" stop="20261226150000 +0000">
-    <title lang="zh">皇牌大放送</title>
-    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226150000 +0000" stop="20261226153000 +0000">
-    <title lang="zh">石評天下 第186集</title>
-    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226153000 +0000" stop="20261226160000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226160000 +0000" stop="20261226162700 +0000">
-    <title lang="zh">鳳凰洲際快車 </title>
-    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226162700 +0000" stop="20261226163000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226163000 +0000" stop="20261226170000 +0000">
-    <title lang="zh">香港新視點 第536集</title>
-    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226170000 +0000" stop="20261226173000 +0000">
-    <title lang="zh">冷暖人生 第457集</title>
-    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226173000 +0000" stop="20261226180000 +0000">
-    <title lang="zh">風雲對話 第450集</title>
-    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226180000 +0000" stop="20261226183000 +0000">
-    <title lang="zh">紀錄大時代 第1724集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226183000 +0000" stop="20261226190000 +0000">
-    <title lang="zh">文化大觀園 第505集</title>
-    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226190000 +0000" stop="20261226193000 +0000">
-    <title lang="zh">新聞今日談 </title>
-    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226193000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">石評天下 第186集</title>
-    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226200000 +0000" stop="20261226210000 +0000">
-    <title lang="zh">我們和牠們 第179集</title>
-    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226210000 +0000" stop="20261226220000 +0000">
-    <title lang="zh">皇牌大放送</title>
-    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226220000 +0000" stop="20261226223000 +0000">
-    <title lang="zh">紀錄大時代 第1724集</title>
-    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226223000 +0000" stop="20261226230000 +0000">
-    <title lang="zh">築夢天下 第511集</title>
-    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226230000 +0000" stop="20261226235500 +0000">
-    <title lang="zh">鳳凰早班車 </title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261226235500 +0000" stop="20261227000000 +0000">
-    <title lang="zh">鳳凰氣象站</title>
-    <desc />
-    <date>2026-12-26</date>
-  </programme>
-  <programme channel="410378" start="20261227000000 +0000" stop="20261228000000 +0000">
-    <title lang="zh">鳳凰早班車 </title>
-    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
-    <date>2026-12-27</date>
-  </programme>
 <channel id="410355">
     <display-name lang="Hong Kong">鳳凰衛視資訊台</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129074347363304_81" />
@@ -1828,6 +861,973 @@
     <title lang="zh">鳳凰早班車</title>
     <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
     <date>2026-12-27</date>
+  </programme>
+<channel id="370172">
+    <display-name lang="Taiwan">民視新聞台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612110836326598_60.png" />
+  </channel>
+  <programme channel="370172" start="20261225000000 +0000" stop="20261225003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225003000 +0000" stop="20261225010000 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225010000 +0000" stop="20261225020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225020000 +0000" stop="20261225030000 +0000">
+    <title lang="zh">民視十點台語新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225030000 +0000" stop="20261225035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225035000 +0000" stop="20261225055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225055000 +0000" stop="20261225080000 +0000">
+    <title lang="zh">頭家來開講【普】(E414)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225080000 +0000" stop="20261225083000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225083000 +0000" stop="20261225090000 +0000">
+    <title lang="zh">民視國際新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225090000 +0000" stop="20261225102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225102500 +0000" stop="20261225115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225115500 +0000" stop="20261225125500 +0000">
+    <title lang="zh">台灣最前線【普】(E2687)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225125500 +0000" stop="20261225135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2687)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225135500 +0000" stop="20261225153000 +0000">
+    <title lang="zh">台灣向前行【普】(E2175)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225153000 +0000" stop="20261225170000 +0000">
+    <title lang="zh">民視午夜新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225170000 +0000" stop="20261225180000 +0000">
+    <title lang="zh">台灣看世界【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225180000 +0000" stop="20261225193000 +0000">
+    <title lang="zh">台灣向前行【普】(E2175)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225193000 +0000" stop="20261225203000 +0000">
+    <title lang="zh">台灣最前線【普】(E2687)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225203000 +0000" stop="20261225213000 +0000">
+    <title lang="zh">台灣最前線【普】(E2687)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225213000 +0000" stop="20261225220000 +0000">
+    <title lang="zh">民視五點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225220000 +0000" stop="20261225230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261225230000 +0000" stop="20261226000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="370172" start="20261226000000 +0000" stop="20261226003000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226003000 +0000" stop="20261226005600 +0000">
+    <title lang="zh">國際早報【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226005600 +0000" stop="20261226010000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E11)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226010000 +0000" stop="20261226020000 +0000">
+    <title lang="zh">民視九點新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226020000 +0000" stop="20261226030000 +0000">
+    <title lang="zh">民視十點新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226030000 +0000" stop="20261226035000 +0000">
+    <title lang="zh">民視十一點新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226035000 +0000" stop="20261226055000 +0000">
+    <title lang="zh">民視午間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226055000 +0000" stop="20261226075600 +0000">
+    <title lang="zh">頭家來開講【普】(E415)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226075600 +0000" stop="20261226080000 +0000">
+    <title lang="zh">飛閱文學地景XII【普】(E12)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226080000 +0000" stop="20261226090000 +0000">
+    <title lang="zh">民視四點新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226090000 +0000" stop="20261226094500 +0000">
+    <title lang="zh">新聞觀測站【普】(E921)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226094500 +0000" stop="20261226095500 +0000">
+    <title lang="zh">民視晚間新聞搶先報【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226095500 +0000" stop="20261226102500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226102500 +0000" stop="20261226115500 +0000">
+    <title lang="zh">民視晚間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226115500 +0000" stop="20261226135500 +0000">
+    <title lang="zh">台灣最前線【普】(E2688)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226135500 +0000" stop="20261226145500 +0000">
+    <title lang="zh">十點不一樣【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226145500 +0000" stop="20261226155500 +0000">
+    <title lang="zh">民視異言堂【普】(E1447)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226155500 +0000" stop="20261226180000 +0000">
+    <title lang="zh">頭家來開講【普】(E415)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226180000 +0000" stop="20261226190000 +0000">
+    <title lang="zh">十點不一樣【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226190000 +0000" stop="20261226200000 +0000">
+    <title lang="zh">民視異言堂【普】(E1447)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226200000 +0000" stop="20261226220000 +0000">
+    <title lang="zh">台灣最前線【普】(E2688)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226220000 +0000" stop="20261226230000 +0000">
+    <title lang="zh">民視六點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261226230000 +0000" stop="20261227000000 +0000">
+    <title lang="zh">民視七點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="370172" start="20261227000000 +0000" stop="20261228000000 +0000">
+    <title lang="zh">民視八點晨間新聞【普】</title>
+    <desc />
+    <date>2026-12-27</date>
+  </programme>
+<channel id="410378">
+    <display-name lang="Hong Kong">鳳凰衛視中文台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129153829170771_55" />
+  </channel>
+  <programme channel="410378" start="20261225000000 +0000" stop="20261225005700 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225005700 +0000" stop="20261225010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225010000 +0000" stop="20261225013000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225013000 +0000" stop="20261225020000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225020000 +0000" stop="20261225025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225025700 +0000" stop="20261225030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225030000 +0000" stop="20261225033000 +0000">
+    <title lang="zh">鳳凰聚焦 第1299集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225033000 +0000" stop="20261225040000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225040000 +0000" stop="20261225045500 +0000">
+    <title lang="zh">鳳凰午間專列 </title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225045500 +0000" stop="20261225050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225050000 +0000" stop="20261225060000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225060000 +0000" stop="20261225063000 +0000">
+    <title lang="zh">我們和牠們 第200集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225063000 +0000" stop="20261225070000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225070000 +0000" stop="20261225075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225075700 +0000" stop="20261225080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225080000 +0000" stop="20261225083000 +0000">
+    <title lang="zh">鳳凰衝擊播 第450集 </title>
+    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225083000 +0000" stop="20261225090000 +0000">
+    <title lang="zh">紀錄大時代 第1723集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225090000 +0000" stop="20261225093000 +0000">
+    <title lang="zh">冷暖人生 第456集</title>
+    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225093000 +0000" stop="20261225100000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225100000 +0000" stop="20261225102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800 </title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225102700 +0000" stop="20261225103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225103000 +0000" stop="20261225110000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225110000 +0000" stop="20261225113000 +0000">
+    <title lang="zh">亞洲財經透視 第1298集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225113000 +0000" stop="20261225120000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225120000 +0000" stop="20261225123000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225123000 +0000" stop="20261225130000 +0000">
+    <title lang="zh">鳳凰衝擊播 第255集 </title>
+    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225130000 +0000" stop="20261225135500 +0000">
+    <title lang="zh">時事直通車 </title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225135500 +0000" stop="20261225140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225140000 +0000" stop="20261225143000 +0000">
+    <title lang="zh">鳳凰聚焦 第1300集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225143000 +0000" stop="20261225150000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225150000 +0000" stop="20261225153000 +0000">
+    <title lang="zh">亞洲財經透視 第1298集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225153000 +0000" stop="20261225160000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225160000 +0000" stop="20261225165700 +0000">
+    <title lang="zh">鳳凰洲際快車 </title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225165700 +0000" stop="20261225170000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225170000 +0000" stop="20261225173000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225173000 +0000" stop="20261225180000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225180000 +0000" stop="20261225183000 +0000">
+    <title lang="zh">紀錄大時代 第1723集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225183000 +0000" stop="20261225190000 +0000">
+    <title lang="zh">亞洲財經透視 第1298集</title>
+    <desc>《亞洲財經透視》: 立足於香港國際中心, 關註每日資本市場動態, 聚焦區內熱門政經事件。匯總境內外媒體多元財經觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225190000 +0000" stop="20261225193000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225193000 +0000" stop="20261225200000 +0000">
+    <title lang="zh">鳳凰聚焦 第1300集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225200000 +0000" stop="20261225203000 +0000">
+    <title lang="zh">冷暖人生 第456集</title>
+    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225203000 +0000" stop="20261225210000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225210000 +0000" stop="20261225213000 +0000">
+    <title lang="zh">有報天天讀 </title>
+    <desc>《有報天天讀》搜羅全球主流的媒體和重要報紙、雜誌的最新資訊和精華焦點, 內容充實, 資訊豐富, 節奏明快, 充滿動感和創意, 是個既有個性, 也有獨到見解的節目。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225213000 +0000" stop="20261225220000 +0000">
+    <title lang="zh">鳳凰衝擊播 第255集 </title>
+    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225220000 +0000" stop="20261225223000 +0000">
+    <title lang="zh">紀錄大時代 第1723集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225223000 +0000" stop="20261225230000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225230000 +0000" stop="20261225235500 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261225235500 +0000" stop="20261226000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="410378" start="20261226000000 +0000" stop="20261226005500 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226005500 +0000" stop="20261226010000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226010000 +0000" stop="20261226013000 +0000">
+    <title lang="zh">鳳凰全球連線 </title>
+    <desc>《鳳凰全球連線》為你帶來世界各地的熱點新聞, 並深入探討事件始末因由, 分析事情的重要性。主持人會於直播時段, 通過衛星、電話與全球各地的鳳凰衛視記者、特約記者、評論員連線, 向你匯報當天要聞。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226013000 +0000" stop="20261226020000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226020000 +0000" stop="20261226025700 +0000">
+    <title lang="zh">鳳凰正點播報 1000 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226025700 +0000" stop="20261226030000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226030000 +0000" stop="20261226033000 +0000">
+    <title lang="zh">鳳凰聚焦 第1300集</title>
+    <desc>《鳳凰聚焦》: 關註重大時政選題, 重大社會事件和新聞熱點。原創性挖掘更多事實與背景。分析梳理新聞的前期後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226033000 +0000" stop="20261226040000 +0000">
+    <title lang="zh">文化大觀園 第505集</title>
+    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226040000 +0000" stop="20261226045500 +0000">
+    <title lang="zh">鳳凰午間專列 </title>
+    <desc>《鳳凰午間專列》: 鳳凰中午的強檔新聞節目, 採取泛中華的報道態度, 關注中國內地的新聞, 也關注香港、台灣以及國際的新聞, 視野更廣闊, 話語空間亦突顯其獨特之處。節目簡潔、實事求事、快人一步, 將新聞帶給正在享用午餐的您, 讓您在休息時段毋須讀報而能輕鬆地接收全球最新出爐的新聞資訊。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226045500 +0000" stop="20261226050000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226050000 +0000" stop="20261226053000 +0000">
+    <title lang="zh">總編輯時間 </title>
+    <desc>《總編輯時間》: 鳳凰總編輯重點編選和剖析一天最值得注意的頭條新聞, 解構事情的來龍去脈, 讓觀眾以評論員的眼光看世界, 深度瞭解重點事項。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226053000 +0000" stop="20261226060000 +0000">
+    <title lang="zh">香港新視點 第535集</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226060000 +0000" stop="20261226061500 +0000">
+    <title lang="zh">我的香港故事 第255集</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226061500 +0000" stop="20261226063000 +0000">
+    <title lang="zh">我的香港故事 第254集</title>
+    <desc>《我的香港故事》: 每集聚焦一位士生土長的香港人或與香港淵源深厚的人物。他們以真攀的語言親述在這座城市的動人經歷, 分享人生的高低起伏、甜酸苦辣。一個個娓娓道來的香港故事, 交織成「港味」十足的人生百態。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226063000 +0000" stop="20261226070000 +0000">
+    <title lang="zh">鳳凰大視野</title>
+    <desc>《鳳凰大視野》: 鳳凰衛視力求創新, 不為人後, 推出鳳凰大視野一系列主題性紀錄片節目, 每周連續播出某一專題, 或是社會焦點、或是歷史紀念日、或特別行動、獨家內幕透析時代局勢, 一氣呵成五集持續播出。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226070000 +0000" stop="20261226075700 +0000">
+    <title lang="zh">鳳凰正點播報 1500 </title>
+    <desc>《鳳凰正點播報》: 每天全球各個角落、各個領域最有價值、新鮮熱辣的新聞大事, 《鳳凰正點播報》為你追蹤報導。第一時間為你送上, 第一時間讓你知道最新發展。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226075700 +0000" stop="20261226080000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226080000 +0000" stop="20261226083000 +0000">
+    <title lang="zh">鳳凰衝擊播 第255集 </title>
+    <desc>《空間觀策》: 高精度觀測空間安全, 洞悉環球風雲變幻。穿梭多維時空, 感知地緣維度。以獨家衛星入點, 網臺聯動, 主打李煒先生獨到見解與策略。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226083000 +0000" stop="20261226090000 +0000">
+    <title lang="zh">紀錄大時代 第1724集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226090000 +0000" stop="20261226093000 +0000">
+    <title lang="zh">近觀中國 第256集</title>
+    <desc>《近觀中國》: 是一檔觀察類紀實節目, 以中英雙語字幕呈現。外國人擔當主角, 遊歷中國各地, 體驗多元生活, 探討熱點事件, 對話不同人群, 挖掘個人故事, 展現中國在政治、經濟、科技、文化等領域發生的變化。節目引入西方視角, 創新有趣、自然真實, 為全球華人觀眾講述中國故事。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226093000 +0000" stop="20261226100000 +0000">
+    <title lang="zh">築夢天下 第511集</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226100000 +0000" stop="20261226102700 +0000">
+    <title lang="zh">鳳凰焦點新聞 1800 </title>
+    <desc>《鳳凰焦點新聞》: 聚焦重大時政議題, 重大社會事件和新聞熱點, 原創性挖掘更多時事與背景, 分析梳理新聞的前因後果, 人物命運, 呈現權威觀點。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226102700 +0000" stop="20261226103000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226103000 +0000" stop="20261226110000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226110000 +0000" stop="20261226113000 +0000">
+    <title lang="zh">我們和牠們 第201集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226113000 +0000" stop="20261226120000 +0000">
+    <title lang="zh">石評天下 第186集</title>
+    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226120000 +0000" stop="20261226130000 +0000">
+    <title lang="zh">冷暖人生 第457集</title>
+    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226130000 +0000" stop="20261226135500 +0000">
+    <title lang="zh">時事直通車 </title>
+    <desc>《時事直通車》: 節目專門網羅國際重大事件和其他集錦新聞、聚焦大陸、台灣及香港的要聞時事。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226135500 +0000" stop="20261226140000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226140000 +0000" stop="20261226150000 +0000">
+    <title lang="zh">皇牌大放送</title>
+    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226150000 +0000" stop="20261226153000 +0000">
+    <title lang="zh">石評天下 第186集</title>
+    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226153000 +0000" stop="20261226160000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226160000 +0000" stop="20261226162700 +0000">
+    <title lang="zh">鳳凰洲際快車 </title>
+    <desc>《鳳凰洲際快車》是鳳凰衛視子夜時段的新聞資訊節目, 為您帶來兩岸三地, 以及國際社會的大小新聞、最新動態和局勢發展。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226162700 +0000" stop="20261226163000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226163000 +0000" stop="20261226170000 +0000">
+    <title lang="zh">香港新視點 第536集</title>
+    <desc>《香港新視點》是一檔廣東話專題節目, 以不同領域切入, 透視香港社會、民生百態、經濟及科技創新, 透過訪問社會各階層及焦點事件人物, 讓觀眾透徹了解香港。節目貼近民情, 瞄準熱點, 從多角度拆解香港的社會時事與前景。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226170000 +0000" stop="20261226173000 +0000">
+    <title lang="zh">冷暖人生 第457集</title>
+    <desc>《冷暖人生》聚焦普通生命個體在時代浪潮中的真實境遇, 通過深度訪談與紀實拍攝, 用一個個鮮活人物, 拼貼出當代中國的“社會影像檔案”。節目涵蓋歷史記憶、社會籮遷、底層生存、人性抉擇等多元領域, 以克制、真誠的敘事, 關注困境中的生命韌性與人性光亮, 以平民視角挖掘“小草般”的生存力量, 形成獨特的人文質感。憑藉極致的人文關懷與敘事張力, 欄目屢獲國內外各項大獎, 成為華語紀實領域的標杆。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226173000 +0000" stop="20261226180000 +0000">
+    <title lang="zh">風雲對話 第450集</title>
+    <desc>《風雲對話》是一個高素質的訪談節目, 節目採訪全球“最關鍵、最前線、最敏感”權傾一時的掌權者, 他們影響並決定著整個國際局勢的變化和發展。一個個世界級人物在節目中, 親自向您剖析他們的觀點。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226180000 +0000" stop="20261226183000 +0000">
+    <title lang="zh">紀錄大時代 第1724集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226183000 +0000" stop="20261226190000 +0000">
+    <title lang="zh">文化大觀園 第505集</title>
+    <desc>《文化大觀園》是鳳凰文化節目的標杆, 深受年輕觀眾喜愛, 是他們了解傳統文化的窗口。「雅文化俗」、「俗文化雅」, 從有形的古物到無形的文化歷史, 節目緊扣大眾議題, 以廣闊視角解讀身邊文化現象。《文化大觀園》走訪中國各地, 打造文化旅遊系列, 深挖地方景觀, 立體多元推廣中國文化, 並提供豐富人文旅行指南。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226190000 +0000" stop="20261226193000 +0000">
+    <title lang="zh">新聞今日談 </title>
+    <desc>《新聞今日談》: 節目針對當天最熱門時事問題, 在觀眾最關注的時刻即時作出評論, 讓觀眾更洞悉事件的真相。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226193000 +0000" stop="20261226200000 +0000">
+    <title lang="zh">石評天下 第186集</title>
+    <desc>《石評天下》是一檔深度政經評論性的週播專題節目。節目透過三個環節: 「石觀世界」、「齊論古今」及「平說新語」, 由資深評論員石齊平以獨特的觀點, 剖析天下政經話題, 縱橫萬里, 借古喻今, 為觀眾深入分析全球大趨勢。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226200000 +0000" stop="20261226210000 +0000">
+    <title lang="zh">我們和牠們 第179集</title>
+    <desc>《我們和牠們》講述人與動物之間有趣、真攀又感人的故事。在這個「治癒系」節目中, 有各種各樣吸引人眼球的動物, 充滿真情流露的時刻, 也傳遞了人與動物自然和諧相處的價值理念, 展示了保護動物的積極態度。人們的善良、可親, 動物們的活潑、可愛, 共同構築了一個個生動又溫馨的場景。節目以紀實拍攝的手法, 從人與動物、自然和諧相處的角度, 講述跨物種的感人故事, 傳遞純潔善良的高尚情操。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226210000 +0000" stop="20261226220000 +0000">
+    <title lang="zh">皇牌大放送</title>
+    <desc>《皇牌大放送》是鳳凰衛視中文台精心製作的週末黃金檔紀錄片節目, 題目緊隨國內外時事焦點, 以及社會歷史文化熱點。節目具備強烈即時性, 將最熱門的社會或時政話題在最令人關注的時間點爆發式呈現。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226220000 +0000" stop="20261226223000 +0000">
+    <title lang="zh">紀錄大時代 第1724集</title>
+    <desc>《紀錄．大時代》: 紀錄珍貴片段, 重溫精彩大時代, 《紀錄．大時代》為您精選鳳凰優秀紀錄片, 把歷史再次真實地呈現眼前。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226223000 +0000" stop="20261226230000 +0000">
+    <title lang="zh">築夢天下 第511集</title>
+    <desc>《築夢天下》: 尋找中外不同風格的建築、民居, 道出背後的環境因素和地理條件, 詳述生活於其間的人物, 細訴人和建築之間糾纏不清的故事。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226230000 +0000" stop="20261226235500 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261226235500 +0000" stop="20261227000000 +0000">
+    <title lang="zh">鳳凰氣象站</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="410378" start="20261227000000 +0000" stop="20261228000000 +0000">
+    <title lang="zh">鳳凰早班車 </title>
+    <desc>《鳳凰早班車》: 透過鳳凰衛視龐大的報導網絡從國際各個主要通訊社獲得新聞資訊, 在早上率先向觀眾報導國際間最新發生的重大事情。</desc>
+    <date>2026-12-27</date>
+  </programme>
+<channel id="545936">
+    <display-name lang="China">CCTV-5 体育</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="545936" start="20261225000300 +0000" stop="20261225010100 +0000">
+    <title lang="zh">2026/2027赛季北欧两项世界杯-奥地利拉姆绍站 男子个人标准台、10公里越野滑雪</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225010100 +0000" stop="20261225023100 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季德甲联赛第14轮 莱比锡—多特蒙德（4K）</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225023100 +0000" stop="20261225035500 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第17轮 广州智都集团—浙江浙商证券</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225035500 +0000" stop="20261225040000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225040000 +0000" stop="20261225043500 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225043500 +0000" stop="20261225045800 +0000">
+    <title lang="zh">艺术里的奥林匹克(4K)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225045800 +0000" stop="20261225063000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 决赛</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225063000 +0000" stop="20261225070000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 表演滑</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225070000 +0000" stop="20261225073000 +0000">
+    <title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 1</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225073000 +0000" stop="20261225085500 +0000">
+    <title lang="zh">实况录像-2026年国际乒联混合团体世界杯 半决赛</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225085500 +0000" stop="20261225090000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225090000 +0000" stop="20261225100000 +0000">
+    <title lang="zh">运动一起赢</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225100000 +0000" stop="20261225103500 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225103500 +0000" stop="20261225113000 +0000">
+    <title lang="zh">篮球公园</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225113000 +0000" stop="20261225133000 +0000">
+    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第18轮 (上海久事 - 山东高速)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225133000 +0000" stop="20261225143500 +0000">
+    <title lang="zh">体育世界</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225143500 +0000" stop="20261225153500 +0000">
+    <title lang="zh">实况录像-华彩2026—CMG体育记忆 5</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225153500 +0000" stop="20261225160500 +0000">
+    <title lang="zh">2026/2027德国足球甲级联赛-第14轮集锦(4K)</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225160500 +0000" stop="20261225170600 +0000">
+    <title lang="zh">实况录像-2026年世界举重锦标赛 1</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225170600 +0000" stop="20261225183600 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第13轮 曼城—利兹联（4K）</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225183600 +0000" stop="20261225200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 北京首钢—辽宁本钢</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225200000 +0000" stop="20261225213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 苏黎世站</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225213000 +0000" stop="20261225220000 +0000">
+    <title lang="zh">实况录像-精品赛事记录-2026年射箭世界杯墨西哥站 中国队金牌2</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225220000 +0000" stop="20261225223000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225223000 +0000" stop="20261225230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261225230000 +0000" stop="20261226000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="545936" start="20261226000300 +0000" stop="20261226003000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季跳台滑雪世界杯 奥地利欣岑巴赫站 女子个人标准台 第一场</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226003000 +0000" stop="20261226015500 +0000">
+    <title lang="zh">国际足球赛场-26-27赛季英超联赛第16轮 桑德兰—水晶宫（4K）</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226015500 +0000" stop="20261226032000 +0000">
+    <title lang="zh">实况录像-2026年ATP年终总决赛 半决赛</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226032000 +0000" stop="20261226043000 +0000">
+    <title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(掘金-勇士)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226043000 +0000" stop="20261226044500 +0000">
+    <title lang="zh">体坛快讯</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226044500 +0000" stop="20261226060500 +0000">
+    <title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(掘金-勇士)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226060500 +0000" stop="20261226062800 +0000">
+    <title lang="zh">艺术里的奥林匹克(4K)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226062800 +0000" stop="20261226073100 +0000">
+    <title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 1</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226073100 +0000" stop="20261226085500 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第18轮 上海久事—山东高速</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226085500 +0000" stop="20261226090000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226090000 +0000" stop="20261226100000 +0000">
+    <title lang="zh">健康舞起来-首届CMG广场舞大赛-11(4K)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226100000 +0000" stop="20261226103000 +0000">
+    <title lang="zh">体育新闻</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226103000 +0000" stop="20261226113000 +0000">
+    <title lang="zh">实况录像-华彩2026—CMG体育记忆 6</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226113000 +0000" stop="20261226135500 +0000">
+    <title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第18轮 (北京首钢 - 广东东阳光)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226135500 +0000" stop="20261226145500 +0000">
+    <title lang="zh">实况录像-WTT总决赛2026 比赛 3</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226145500 +0000" stop="20261226170600 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第17轮 (伊普斯威奇—布伦特福德)</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226170600 +0000" stop="20261226183600 +0000">
+    <title lang="zh">2026国际足联U17世界杯-决赛（4K）</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226183600 +0000" stop="20261226200000 +0000">
+    <title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第16轮 浙江稠州金租—山西汾酒</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226200000 +0000" stop="20261226213000 +0000">
+    <title lang="zh">实况录像-2026年世界田联钻石联赛 布鲁塞尔站 1</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226213000 +0000" stop="20261226220000 +0000">
+    <title lang="zh">实况录像-2026年射箭世界杯 中国站 1</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226220000 +0000" stop="20261226223000 +0000">
+    <title lang="zh">2026/2027英格兰足球超级联赛-第12轮集锦（4K）</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226223000 +0000" stop="20261226230000 +0000">
+    <title lang="zh">健身动起来</title>
+    <desc />
+    <date>2026-12-26</date>
+  </programme>
+  <programme channel="545936" start="20261226230000 +0000" stop="20261227000000 +0000">
+    <title lang="zh">体坛晨报</title>
+    <desc />
+    <date>2026-12-26</date>
   </programme>
 <channel id="CNN.International.us2">
     <icon src="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=360&amp;h=270" />
